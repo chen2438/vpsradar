@@ -209,3 +209,28 @@ vpspioneer:
   website: "https://vpspioneer.com/"
   intro_zh: "VPSPioneer 由英国注册公司 VPSPIONEER LTD(No. 16893138)运营,在法国和土耳其布尔萨提供 KVM VPS 与虚拟主机,含每日快照与 30 天退款。"
   intro_en: "VPSPioneer is operated by VPSPIONEER LTD (England and Wales No. 16893138) and offers KVM VPS and web hosting in France and Bursa, Türkiye, with daily snapshots and a 30-day money-back guarantee."
+mam-jahn:
+  name: "MAM-JAHN"
+  website: "https://mam-jahn.de/"
+  intro_zh: "MAM-JAHN 是德国巴伐利亚州 Darkmatter IT 旗下主机品牌,在法兰克福 firstcolo FRA4(自有 AS201687)提供 AMD EPYC KVM VPS、Storage Box 与 WireGuard VPN。"
+  intro_en: "MAM-JAHN is the hosting brand of Darkmatter IT in Bavaria, Germany, offering AMD EPYC KVM VPS, Storage Boxes and WireGuard VPN in Frankfurt (firstcolo FRA4, AS201687)."
+datascale:
+  name: "Datascale"
+  website: "https://datascale.kr/"
+  intro_zh: "Datascale 由韩国 Deluna Labs Inc.(Tefexia Co., Ltd. 子公司)于 2026 年推出,在首尔 NetRealty SEL1 提供 AMD EPYC KVM VPS 与 BYO-ASN BGP 服务。"
+  intro_en: "Datascale was launched in 2026 by Deluna Labs Inc. (a subsidiary of Tefexia Co., Ltd.), offering AMD EPYC KVM VPS and BYO-ASN BGP in Seoul (NetRealty SEL1), South Korea."
+hostcry:
+  name: "HostCry"
+  website: "https://hostcry.com/"
+  intro_zh: "HostCry(HOSTCRY SMC-PRIVATE LIMITED)成立于 2017 年,总部位于巴基斯坦,提供美国纽约州水牛城 KVM VPS、虚拟主机、WordPress 托管与域名服务。"
+  intro_en: "HostCry (HOSTCRY SMC-PRIVATE LIMITED), established in 2017 in Pakistan, offers Buffalo, New York KVM VPS, shared and WordPress hosting, and domain registration."
+packetra:
+  name: "Packetra"
+  website: "https://packetra.com/"
+  intro_zh: "Packetra 提供注重隐私、免 KYC 的芬兰图尔库与赫尔辛基 KVM VPS,支持自建 BTCPay 比特币/门罗币(XMR)及多种方式付款。"
+  intro_en: "Packetra offers privacy-focused, no-KYC KVM VPS in Turku and Helsinki, Finland, accepting Bitcoin and Monero via self-hosted BTCPay Server alongside PayPal, Wise and cards."
+xcloud:
+  name: "xCloud"
+  website: "https://xcloud.host/"
+  intro_zh: "xCloud(xCloud Hosting, LLC)提供自带控制面板的托管 Cloud VPS 与自管服务器面板服务,机房覆盖美国、英国、荷兰、德国和新加坡。"
+  intro_en: "xCloud (xCloud Hosting, LLC) offers managed Cloud VPS with the xCloud control panel included and self-managed server control panel hosting across the USA, UK, Netherlands, Germany and Singapore."
