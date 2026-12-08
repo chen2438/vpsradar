@@ -234,3 +234,8 @@ xcloud:
   website: "https://xcloud.host/"
   intro_zh: "xCloud(xCloud Hosting, LLC)提供自带控制面板的托管 Cloud VPS 与自管服务器面板服务,机房覆盖美国、英国、荷兰、德国和新加坡。"
   intro_en: "xCloud (xCloud Hosting, LLC) offers managed Cloud VPS with the xCloud control panel included and self-managed server control panel hosting across the USA, UK, Netherlands, Germany and Singapore."
+hkgserver:
+  name: "HKGserver"
+  website: "https://www.hkgserver.com/"
+  intro_zh: "HKGserver 成立于 2022 年,主营中国香港、美国、日本、韩国、德国机房的云服务器、物理服务器与站群业务,支持支付宝付款。"
+  intro_en: "HKGserver, founded in 2022, offers cloud servers, dedicated servers and multi-IP servers in Hong Kong, the US, Japan, South Korea and Germany, supporting Alipay."
