@@ -239,3 +239,23 @@ hkgserver:
   website: "https://www.hkgserver.com/"
   intro_zh: "HKGserver 成立于 2022 年,主营中国香港、美国、日本、韩国、德国机房的云服务器、物理服务器与站群业务,支持支付宝付款。"
   intro_en: "HKGserver, founded in 2022, offers cloud servers, dedicated servers and multi-IP servers in Hong Kong, the US, Japan, South Korea and Germany, supporting Alipay."
+nolimithost:
+  name: "NolimitHost"
+  website: "https://nolimitcloud.eu/"
+  intro_zh: "NolimitHost(nolimitcloud.eu, AS211693)提供德国法兰克福、荷兰艾厄尔斯霍芬与美国芝加哥的 KVM NVMe VPS 及存储型 VPS。"
+  intro_en: "NolimitHost (nolimitcloud.eu, AS211693) offers KVM NVMe VPS and storage VPS in Frankfurt, Germany, Eygelshoven, Netherlands and Chicago, USA."
+antihost:
+  name: "Antihost"
+  website: "https://antihost.com/"
+  intro_zh: "Antihost(Antihost S.R.L.,罗马尼亚注册)提供免 KYC 的美国新泽西 Ryzen 9950X3D 与荷兰 Xeon / SSD 存储 KVM VPS,全线含 1Gbps 不限流量与每周备份。"
+  intro_en: "Antihost (Antihost S.R.L., registered in Romania) offers no-KYC KVM VPS in New Jersey (Ryzen 9950X3D) and the Netherlands (Xeon & SSD storage) with 1 Gbps unmetered traffic and weekly backups."
+orangevps:
+  name: "OrangeVPS"
+  website: "https://orangevps.com/"
+  intro_zh: "OrangeVPS 提供新加坡、中国香港与美国堪萨斯城等地的 NVMe KVM VPS,支持 Linux/Windows、嵌套虚拟化及支付宝等多种付款方式。"
+  intro_en: "OrangeVPS provides NVMe KVM VPS in Singapore, Hong Kong and Kansas City, USA, supporting Linux/Windows, nested virtualization and Alipay alongside card and crypto payments."
+privatebyte:
+  name: "PrivateByte"
+  website: "https://privatebyte.com/"
+  intro_zh: "PrivateByte(PrivateByte LTD, AS219469)提供美国达拉斯、荷兰阿姆斯特丹与英国伦敦的 AMD EPYC 不限流量 KVM VPS,支持每日自动备份与加密货币支付。"
+  intro_en: "PrivateByte (PrivateByte LTD, AS219469) offers unmetered AMD EPYC KVM VPS in Dallas, Amsterdam and London with automated daily backups and cryptocurrency payments."
