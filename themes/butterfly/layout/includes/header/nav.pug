@@ -12,16 +12,6 @@ nav#nav
           i.fa-solid.fa-circle-arrow-left
           span= '  ' + _p('post.back_to_home')
 
-  - const languages = language_links()
-  a#language-switcher.site-page(href=languages.other hreflang=page.lang === 'en' ? 'zh-CN' : 'en' lang=page.lang === 'en' ? 'zh-CN' : 'en' aria-label=page.lang === 'en' ? '切换到中文' : 'Switch to English' style='margin-left:auto;margin-right:16px;white-space:nowrap')= page.lang === 'en' ? '中文' : 'English'
-
-  details.deal-search
-    summary= page.lang === 'en' ? 'Search' : '搜索'
-    .deal-search-panel
-      label(for='deal-search-input')= page.lang === 'en' ? 'Search deals' : '搜索优惠'
-      input#deal-search-input(type='search' data-index=page.lang === 'en' ? '/en/search-v4.json' : '/search-v4.json' autocomplete='off')
-      p#deal-search-status(role='status')
-      ul#deal-search-results
   #menus
     if theme.search.use
       #search-button
@@ -31,6 +21,22 @@ nav#nav
     if theme.menu
       != partial('includes/header/menu_item', {}, {cache: true})
 
-      #toggle-menu
-        span.site-page
-          i.fas.fa-bars.fa-fw
+  .nav-actions
+    details.deal-search
+      summary.site-page
+        i.fas.fa-search.fa-fw
+        span= ' ' + (page.lang === 'en' ? 'Search' : '搜索')
+      .deal-search-panel
+        label(for='deal-search-input')= page.lang === 'en' ? 'Search deals' : '搜索优惠'
+        input#deal-search-input(type='search' placeholder=page.lang === 'en' ? 'Vendor, region, coupon…' : '输入商家、地区或优惠码…' data-index=page.lang === 'en' ? '/en/search-v4.json' : '/search-v4.json' autocomplete='off')
+        p#deal-search-status(role='status')
+        ul#deal-search-results
+    - const languages = language_links()
+    a#language-switcher.site-page(href=languages.other hreflang=page.lang === 'en' ? 'zh-CN' : 'en' lang=page.lang === 'en' ? 'zh-CN' : 'en' aria-label=page.lang === 'en' ? '切换到中文' : 'Switch to English')
+      i.fas.fa-language.fa-fw
+      span= ' ' + (page.lang === 'en' ? '中文' : 'English')
+
+  if theme.menu
+    #toggle-menu
+      span.site-page
+        i.fas.fa-bars.fa-fw

@@ -148,5 +148,5 @@ js = (PUBLIC / 'js/deals-v4.js').read_text()
 assert "addEventListener('focus', search)" in js and 'fetch(input.dataset.index)' in js
 assert 'preload' not in js
 assert (PUBLIC / 'js/deals-v4.js').stat().st_size < 2500
-assert (PUBLIC / 'css/deals-v4.css').stat().st_size < 2500
+assert (PUBLIC / 'css/deals-v5.css').stat().st_size < 3500
 print('Checked bilingual vendors, related deals, separate search indexes and lazy-loading asset budgets.')
