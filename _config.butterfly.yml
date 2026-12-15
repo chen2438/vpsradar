@@ -19,24 +19,22 @@ nav:
 
 menu:
   首页: / || fas fa-home
-  # Tags: /tags/ || fas fa-tags
+  地区 || fas fa-globe:
+    美国: /tags/美国VPS/
+    香港: /tags/香港VPS/
+    日本: /tags/日本VPS/
+    新加坡: /tags/新加坡VPS/
+    德国: /tags/德国VPS/
+    英国: /tags/英国VPS/
+    荷兰: /tags/荷兰VPS/
+    加拿大: /tags/加拿大VPS/
+    韩国: /tags/韩国VPS/
+    欧洲: /tags/欧洲VPS/
+    全部标签: /tags/
   商家: /vendors/ || fas fa-store
-  评测: /tags/评测/ || fas fa-file-alt
-  🇨🇳: /tags/国内VPS/
-  🇭🇰: /tags/香港VPS/
-  🇲🇴: /tags/澳门VPS/
-  🇸🇬: /tags/新加坡VPS/
-  🇯🇵: /tags/日本VPS/
-  🇺🇸: /tags/美国VPS/
-  🇬🇧: /tags/英国VPS/
-  🇩🇪: /tags/德国VPS/
-  🇳🇱: /tags/荷兰VPS/
-  🇲🇩: /tags/摩尔多瓦VPS/
   独服: /tags/独服/ || fas fa-server
-  IEPL/IPLC专线: /tags/IEPL-IPLC专线/ || fas fa-bolt
-  # List||fas fa-list:
-  #   Music: /music/ || fas fa-music
-  #   Movie: /movies/ || fas fa-video
+  专线: /tags/IEPL-IPLC专线/ || fas fa-bolt
+  评测: /tags/评测/ || fas fa-file-alt
 
 # --------------------------------------
 # Code Blocks Settings
@@ -1162,17 +1160,19 @@ CDN:
 # Language-specific navigation; Chinese menu above keeps its existing URLs.
 menu_en:
   Home: /en/ || fas fa-home
+  Regions || fas fa-globe:
+    United States: /en/tags/US-VPS/
+    Hong Kong: /en/tags/Hong-Kong-VPS/
+    Japan: /en/tags/Japan-VPS/
+    Singapore: /en/tags/Singapore-VPS/
+    Germany: /en/tags/Germany-VPS/
+    United Kingdom: /en/tags/UK-VPS/
+    Netherlands: /en/tags/Netherlands-VPS/
+    Canada: /en/tags/Canada-VPS/
+    South Korea: /en/tags/South-Korea-VPS/
+    Europe: /en/tags/Europe-VPS/
+    All Tags: /en/tags/
   Vendors: /en/vendors/ || fas fa-store
+  Dedicated: /en/tags/Dedicated-Servers/ || fas fa-server
+  Private Lines: /en/tags/IEPL-IPLC-Private-Lines/ || fas fa-bolt
   Reviews: /en/tags/Reviews/ || fas fa-file-alt
-  🇨🇳: /en/tags/China-VPS/
-  🇭🇰: /en/tags/Hong-Kong-VPS/
-  🇲🇴: /en/tags/Macau-VPS/
-  🇸🇬: /en/tags/Singapore-VPS/
-  🇯🇵: /en/tags/Japan-VPS/
-  🇺🇸: /en/tags/US-VPS/
-  🇬🇧: /en/tags/UK-VPS/
-  🇩🇪: /en/tags/Germany-VPS/
-  🇳🇱: /en/tags/Netherlands-VPS/
-  🇲🇩: /en/tags/Moldova-VPS/
-  Dedicated Servers: /en/tags/Dedicated-Servers/ || fas fa-server
-  IEPL/IPLC Private Lines: /en/tags/IEPL-IPLC-Private-Lines/ || fas fa-bolt
