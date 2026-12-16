@@ -425,6 +425,16 @@ privatebyte:
   website: "https://privatebyte.com/"
   intro_zh: "PrivateByte(PrivateByte LTD, AS219469)提供美国达拉斯、荷兰阿姆斯特丹与英国伦敦的 AMD EPYC 不限流量 KVM VPS,支持每日自动备份与加密货币支付。"
   intro_en: "PrivateByte (PrivateByte LTD, AS219469) offers unmetered AMD EPYC KVM VPS in Dallas, Amsterdam and London with automated daily backups and cryptocurrency payments."
+cubepath:
+  name: "CubePath"
+  website: "https://cubepath.com/"
+  intro_zh: "CubePath 提供美国休斯顿、迈阿密、阿什本与西班牙巴塞罗那的按小时计费云服务器、Spot 抢占式 VPS 及 Kubernetes 节点池。"
+  intro_en: "CubePath offers hourly-billed cloud servers, Spot VPS instances and Kubernetes node pools across Houston, Miami, Ashburn and Barcelona."
+novixlink:
+  name: "NovixLink"
+  website: "https://novixlink.com/"
+  intro_zh: "NovixLink(诺联主机, Sanyi BBH Inc.)总部位于加拿大多伦多,主营加拿大 Beanfield 真家宽、美国双ISP 住宅 IP 及中国优化线路 VPS,支持支付宝。"
+  intro_en: "NovixLink (Sanyi BBH Inc.), based in Toronto, Canada, offers Canadian Beanfield residential IP VPS, US dual-ISP residential VPS and China-optimized routes."
 ciallo:
   name: "Ciallo Network"
   website: "https://ciallonet.works/"
