@@ -265,7 +265,7 @@ noticeOutdate:
   # Style: simple / flat
   style: flat
   # When will it be shown
-  limit_day: 365
+  limit_day: 45
   # Position: top / bottom
   position: top
   message_prev: 自上次更新已经过了

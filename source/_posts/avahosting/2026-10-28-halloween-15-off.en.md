@@ -13,6 +13,7 @@ description: "Ava.hosting Halloween sale: coupon AVABOO gives 15% off new web ho
 price: "Web hosting from €1.99/month"
 coupon: "AVABOO"
 buy_url: "https://ava.hosting/vps/"
+expires: "2026-11-14"
 copyright: false
 ---
 ## Ava.hosting Halloween: 15% off

@@ -14,6 +14,7 @@ price: "From €11/year"
 location: "Chișinău, Moldova"
 coupon: "BFAVA"
 buy_url: "https://ava.hosting/"
+expires: "2026-12-02"
 copyright: false
 ---
 ## Ava.hosting Black Friday code BFAVA and VPS Nano

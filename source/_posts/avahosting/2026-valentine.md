@@ -11,6 +11,7 @@ description:
 location: "摩尔多瓦"
 coupon: "VAL10"
 buy_url: "https://ava.hosting/"
+expires: "2026-02-23"
 copyright: false
 ---
 

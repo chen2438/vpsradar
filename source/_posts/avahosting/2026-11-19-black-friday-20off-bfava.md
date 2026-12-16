@@ -13,6 +13,7 @@ price: "€11/年起"
 location: "摩尔多瓦基希讷乌"
 coupon: "BFAVA"
 buy_url: "https://ava.hosting/zh/"
+expires: "2026-12-02"
 copyright: false
 ---
 ## Ava.hosting 黑五八折码 BFAVA 与 VPS Nano

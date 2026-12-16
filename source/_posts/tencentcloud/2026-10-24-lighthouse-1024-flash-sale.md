@@ -11,6 +11,7 @@ description: 腾讯云轻量云 1024 程序员节 24 小时每小时整点秒杀
 price: "¥99/年起"
 location: "硅谷 / 东京 / 曼谷等多地域"
 buy_url: "https://cloud.tencent.com/"
+expires: "2026-10-24"
 copyright: false
 ---
 ## 腾讯云轻量云 1024 限时秒杀

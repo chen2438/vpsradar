@@ -11,6 +11,7 @@ description: "Tencent Cloud Lighthouse 1024 Programmers' Day: 24 hourly flash sa
 price: "¥99/yr+"
 location: "Silicon Valley / Tokyo / Bangkok & more"
 buy_url: "https://cloud.tencent.com/"
+expires: "2026-10-24"
 copyright: false
 lang: en
 translation_key: tencentcloud/2026-10-24-lighthouse-1024-flash-sale

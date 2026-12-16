@@ -12,6 +12,7 @@ description: Ava.hosting 万圣节促销 优惠码 AVABOO 虚拟主机 VPS 独�
 price: "虚拟主机 €1.99/月起"
 coupon: "AVABOO"
 buy_url: "https://ava.hosting/zh/vps/"
+expires: "2026-11-14"
 copyright: false
 ---
 ## Ava.hosting 万圣节 85 折
