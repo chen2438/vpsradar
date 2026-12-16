@@ -8,6 +8,9 @@ tags:
 - Dedicated Servers
 - US VPS
 description: "ReliableSite dedicated servers from $49/month with Ryzen, EPYC and Intel options in Amsterdam, New York, Los Angeles, Dallas, Mexico and Miami; instant delivery."
+price: "$49/mo+"
+location: "NYC / LA / Dallas / Miami / Amsterdam / Mexico"
+buy_url: "https://www.reliablesite.net/dedicated-servers/"
 copyright: false
 lang: en
 translation_key: reliablesite/2026-10-27-dedicated-from-49

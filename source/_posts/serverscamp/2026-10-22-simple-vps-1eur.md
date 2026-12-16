@@ -8,6 +8,9 @@ tags:
 - 罗马尼亚VPS
 - 新品
 description: ServersCamp 推出 Simple VPS 每月 1 欧元起 布加勒斯特 KVM 本地 SSD NVMe 按小时计费 日备份
+price: "€1.00/月起"
+location: "罗马尼亚布加勒斯特"
+buy_url: "https://serverscamp.com/"
 copyright: false
 ---
 ## ServersCamp Simple VPS 上线,€1/月起

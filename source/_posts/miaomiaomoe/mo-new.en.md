@@ -8,6 +8,8 @@ tags:
 - Macau VPS
 - Hong Kong VPS
 description: ""
+location: "Hong Kong (Macau IP)"
+buy_url: "https://miaomiao.moe/"
 copyright: false
 lang: en
 translation_key: miaomiaomoe/mo-new

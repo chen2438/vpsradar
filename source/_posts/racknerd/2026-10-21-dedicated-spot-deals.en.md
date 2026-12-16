@@ -7,6 +7,10 @@ categories:
 tags:
 - Dedicated Servers
 description: "RackNerd dedicated-server deals: 18 configurations from $105/month with 100TB traffic and 1Gbps bandwidth. Very limited stock, first come, first served."
+price: "$105/mo+"
+location: "United States"
+network: "1 Gbps · 100 TB/mo"
+buy_url: "https://www.racknerd.com/"
 copyright: false
 lang: en
 translation_key: racknerd/2026-10-21-dedicated-spot-deals

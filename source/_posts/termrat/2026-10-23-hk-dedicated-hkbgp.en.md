@@ -8,6 +8,10 @@ tags:
 - Hong Kong VPS
 - Dedicated Servers
 description: "TermRat Hong Kong Dell enterprise dedicated servers: international HKBGP from $280/month, mainland-optimized HKBGP-CN from $1250/month; try before paying."
+price: "$280/mo+"
+location: "Hong Kong"
+network: "HKBGP / HKBGP-CN · Up to 10 Gbps"
+buy_url: "https://cloud.termrat.com/index.php?rp=/store/dedicated-servers"
 copyright: false
 lang: en
 translation_key: termrat/2026-10-23-hk-dedicated-hkbgp

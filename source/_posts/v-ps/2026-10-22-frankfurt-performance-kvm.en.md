@@ -8,6 +8,10 @@ tags:
 - Germany VPS
 - New Products
 description: "V.PS Frankfurt, Germany Performance KVM VPS launch: EPYC 7003, NVMe and China-optimized CTGNet / CUP / CMIN2 routing, from €9.95/month."
+price: "€9.95/mo+"
+location: "Frankfurt, Germany"
+network: "China Optimized (CTGNet / CUP / CMIN2)"
+buy_url: "https://vps.hosting/"
 copyright: false
 lang: en
 translation_key: v-ps/2026-10-22-frankfurt-performance-kvm

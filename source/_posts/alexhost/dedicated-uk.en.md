@@ -8,6 +8,9 @@ tags:
 - UK VPS
 - Dedicated Servers
 description: ""
+price: "€221/mo"
+location: "United Kingdom"
+buy_url: "https://alexhost.com/"
 copyright: false
 lang: en
 translation_key: alexhost/dedicated-uk

@@ -7,6 +7,8 @@ categories:
 tags:
 - 独服
 description: OVHcloud ECO 低价独立服务器优惠码 免购置费码与年付 9 折码 主机百科频道发布
+coupon: "m2Kt3XhD"
+buy_url: "https://eco.ovhcloud.com/en-ie/"
 copyright: false
 ---
 ## OVHcloud ECO 优惠码

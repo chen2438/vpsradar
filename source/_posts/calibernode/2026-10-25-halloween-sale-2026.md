@@ -8,6 +8,10 @@ tags:
 - 美国VPS
 - 万圣节
 description: Caliber Node 万圣节七天特价 10月26日至11月1日 每日解锁新优惠 首日 Small Cloud Apps 年付 8 美元 优惠码 TREAT26
+price: "$8/年起"
+location: "美国达拉斯 / 多地区"
+expires: "2026-11-01"
+buy_url: "https://calibernode.com/halloween"
 copyright: false
 ---
 ## Caliber Node 万圣节 7 天特价

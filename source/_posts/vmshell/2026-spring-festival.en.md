@@ -11,6 +11,10 @@ tags:
 - US VPS
 - UK VPS
 description: ""
+price: "$33/yr+"
+location: "HK / Macau / Japan / US / UK"
+network: "HK CMIN2 & more"
+buy_url: "https://vmshell.com/"
 copyright: false
 lang: en
 translation_key: vmshell/2026-spring-festival

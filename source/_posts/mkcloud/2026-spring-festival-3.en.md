@@ -7,6 +7,10 @@ categories:
 tags:
 - IEPL-IPLC Private Lines
 description: ""
+price: "¥399/yr+"
+location: "Shenzhen-HK / Shanghai-JP / Shanghai-HK"
+network: "IEPL / IPLC Private Line"
+buy_url: "https://www.mkcloud.net/"
 copyright: false
 lang: en
 translation_key: mkcloud/2026-spring-festival-3

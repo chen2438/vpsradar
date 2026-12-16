@@ -8,6 +8,9 @@ tags:
 - 摩尔多瓦VPS
 - 独服
 description: 
+location: "摩尔多瓦"
+coupon: "VAL10"
+buy_url: "https://ava.hosting/"
 copyright: false
 ---
 

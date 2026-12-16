@@ -11,6 +11,10 @@ tags:
 - 美国VPS
 - 英国VPS
 description: 
+price: "$33/年起"
+location: "香港 / 澳门 / 日本 / 美国 / 英国"
+network: "香港 CMIN2 等"
+buy_url: "https://vmshell.com/"
 copyright: false
 ---
 

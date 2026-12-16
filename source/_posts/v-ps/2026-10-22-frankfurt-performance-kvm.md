@@ -8,6 +8,10 @@ tags:
 - 德国VPS
 - 新品
 description: V.PS 德国法兰克福 Performance KVM VPS 正式上线 EPYC 7003 NVMe 中国优化路由 CTGNet CUP CMIN2 9.95 欧元月起
+price: "€9.95/月起"
+location: "德国法兰克福"
+network: "三网优化 (CTGNet / CUP / CMIN2)"
+buy_url: "https://vps.hosting/"
 copyright: false
 ---
 ## V.PS 德国法兰克福 Performance KVM VPS 正式上线

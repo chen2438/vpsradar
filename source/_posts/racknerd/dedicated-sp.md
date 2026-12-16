@@ -8,6 +8,9 @@ tags:
 - 美国VPS
 - 独服
 description: 
+location: "美国洛杉矶 / 纽约"
+network: "10 Gbps 不限流量"
+buy_url: "https://www.racknerd.com/"
 copyright: false
 ---
 

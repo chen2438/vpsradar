@@ -8,6 +8,9 @@ tags:
 - 澳门VPS
 - 香港VPS
 description: 
+location: "中国香港（澳门归属 IP）"
+coupon: "MO35OFF"
+buy_url: "https://mhyidc.com/"
 copyright: false
 ---
 

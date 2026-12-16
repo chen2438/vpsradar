@@ -8,6 +8,9 @@ tags:
 - 日本VPS
 - 美国VPS
 description: 腾讯云轻量云 1024 程序员节 24 小时每小时整点秒杀 不限新老用户 硅谷东京曼谷 2核2G20M 99元每年
+price: "¥99/年起"
+location: "硅谷 / 东京 / 曼谷等多地域"
+buy_url: "https://cloud.tencent.com/"
 copyright: false
 ---
 ## 腾讯云轻量云 1024 限时秒杀

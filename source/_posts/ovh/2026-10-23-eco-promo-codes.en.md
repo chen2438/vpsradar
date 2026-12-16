@@ -7,6 +7,8 @@ categories:
 tags:
 - Dedicated Servers
 description: "Budget OVHcloud ECO dedicated-server codes for a setup-fee waiver and 10% off annual billing, posted by the 主机百科 channel."
+coupon: "m2Kt3XhD"
+buy_url: "https://eco.ovhcloud.com/en-ie/"
 copyright: false
 lang: en
 translation_key: ovh/2026-10-23-eco-promo-codes

@@ -8,6 +8,11 @@ tags:
 - Hong Kong VPS
 - Public Beta
 description: "磐石云 new Hong Kong region: China Mobile / China Unicom optimized NAT, 500Mbps and unlimited traffic, free public beta, one per person; test servers stop November 22."
+price: "Free beta"
+location: "Hong Kong"
+network: "500 Mbps Unmetered · NAT"
+expires: "2026-11-22"
+buy_url: "https://www.rockcloud.vip/index.php?rp=/store/xiang-gang-xin-qu-yi-dong-lian-tong-you-hua/nat"
 copyright: false
 lang: en
 translation_key: rockcloud/2026-10-22-hk-nat-free-beta

@@ -8,6 +8,9 @@ tags:
 - Romania VPS
 - New Products
 description: "ServersCamp Simple VPS from €1/month: Bucharest KVM with local SSD/NVMe, hourly billing and daily backups."
+price: "€1.00/mo+"
+location: "Bucharest, Romania"
+buy_url: "https://serverscamp.com/"
 copyright: false
 lang: en
 translation_key: serverscamp/2026-10-22-simple-vps-1eur

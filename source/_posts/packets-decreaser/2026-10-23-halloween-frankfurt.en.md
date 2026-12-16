@@ -8,6 +8,9 @@ tags:
 - Germany VPS
 - Halloween
 description: "Packets Decreaser Halloween sale: Frankfurt Equinix FR7 EPYC KVM, 3 cores and 10GB for €7.26/month; IPv6-only from €31/year."
+price: "€7.26/mo+ · IPv6 €31/yr"
+location: "Frankfurt, Germany (Equinix FR7)"
+buy_url: "https://cp.packets-decreaser.net/cart/halloween-deals/"
 copyright: false
 lang: en
 translation_key: packets-decreaser/2026-10-23-halloween-frankfurt

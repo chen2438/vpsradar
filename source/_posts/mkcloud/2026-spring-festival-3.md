@@ -7,6 +7,10 @@ categories:
 tags:
 - IEPL/IPLC专线
 description: 
+price: "¥399/年起"
+location: "深港 / 沪日 / 沪港"
+network: "IEPL / IPLC 专线"
+buy_url: "https://www.mkcloud.net/"
 copyright: false
 ---
 

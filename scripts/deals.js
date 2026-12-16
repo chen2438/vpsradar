@@ -47,7 +47,8 @@ hexo.extend.helper.register('deal_summary', function (post) {
 hexo.extend.helper.register('vendor_related', function (post) {
   const ids = post.categories.toArray().map(c => c._id);
   const posts = latest(this.site.posts.toArray().filter(p => p.path !== post.path && p.categories.toArray().some(c => ids.includes(c._id)))).slice(0, 5);
-  return `<section class="vendor-related"><h2>${t(this).related}</h2>${posts.length ? list(this, posts) : ''}</section>`;
+  if (!posts.length) return '';
+  return `<section class="vendor-related"><h2>${t(this).related}</h2>${list(this, posts)}</section>`;
 });
 hexo.extend.helper.register('vendor_header', function () {
   const term = this.site.categories.toArray().find(c => c.name === this.page.category);

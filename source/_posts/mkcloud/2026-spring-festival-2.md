@@ -7,6 +7,9 @@ categories:
 tags:
 - IEPL/IPLC专线
 description: 
+location: "广港 / 沪日 / 沪港"
+network: "IEPL / IPLC 专线"
+buy_url: "https://www.mkcloud.net/"
 copyright: false
 ---
 

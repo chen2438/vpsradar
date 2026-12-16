@@ -8,6 +8,9 @@ tags:
 - 独服
 - 美国VPS
 description: ReliableSite 独立服务器 49 美元月起 Ryzen EPYC Intel 阿姆斯特丹 纽约 洛杉矶 达拉斯 墨西哥 迈阿密 即时交付
+price: "$49/月起"
+location: "纽约 / 洛杉矶 / 达拉斯 / 迈阿密 / 阿姆斯特丹 / 墨西哥"
+buy_url: "https://www.reliablesite.net/dedicated-servers/"
 copyright: false
 ---
 ## ReliableSite 独立服务器(自有硬件与网络)

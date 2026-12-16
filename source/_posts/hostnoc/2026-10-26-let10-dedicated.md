@@ -8,6 +8,9 @@ tags:
 - 独服
 - 欧洲独服
 description: HostNoc 六款独立服务器 巴黎 阿姆斯特丹 杜塞尔多夫 达拉斯 伦敦 悉尼 15.95 美元月起 优惠码 LET10 首月额外九折
+price: "$15.95/月起"
+coupon: "LET10"
+buy_url: "https://hostnoc.com/"
 copyright: false
 ---
 ## HostNoc 独立服务器特价(LET10 首月额外 9 折)

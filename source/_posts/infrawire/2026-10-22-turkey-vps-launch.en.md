@@ -8,6 +8,11 @@ tags:
 - Turkey VPS
 - New Products
 description: "Infrawire Turkey VPS Entry: €8.30/month, 2 cores, 4GB RAM, NVMe and unlimited traffic, Linux or Windows; code LOWENDTALK gives 15% off the first month."
+price: "€8.30/mo+"
+location: "Turkey"
+network: "10 Gbps Unmetered"
+coupon: "LOWENDTALK"
+buy_url: "https://infrawire.net/vps/turkey"
 copyright: false
 lang: en
 translation_key: infrawire/2026-10-22-turkey-vps-launch

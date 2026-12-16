@@ -7,6 +7,10 @@ categories:
 tags:
 - Germany VPS
 description: ""
+price: "¥1/mo"
+location: "Germany"
+network: "1 Gbps · NAT"
+buy_url: "https://www.qbitcloud.top/"
 copyright: false
 lang: en
 translation_key: qbitcloud/de-nat

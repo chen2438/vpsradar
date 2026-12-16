@@ -7,6 +7,9 @@ categories:
 tags:
 - Singapore VPS
 description: ""
+location: "Singapore"
+network: "1 Gbps · International BGP · NAT"
+buy_url: "https://www.rockcloud.vip/"
 copyright: false
 lang: en
 translation_key: rockcloud/new-sg-bgp-nat

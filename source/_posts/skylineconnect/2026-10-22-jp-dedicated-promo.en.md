@@ -8,6 +8,10 @@ tags:
 - Japan VPS
 - Dedicated Servers
 description: "Skyline Connect Tokyo dedicated-server limited-time sale: Xeon Gold 6138, 32GB RAM, 25Gbps port, $129/month; only 1 left."
+price: "$129/mo"
+location: "Tokyo, Japan"
+network: "25 Gbps International · BYOIP/BGP"
+buy_url: "https://www.skylineconnect.io/"
 copyright: false
 lang: en
 translation_key: skylineconnect/2026-10-22-jp-dedicated-promo

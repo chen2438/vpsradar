@@ -8,6 +8,9 @@ tags:
 - US VPS
 - Black Friday
 description: "Raff Technologies Virginia AMD EPYC NVMe KVM VPS: General Purpose 30% off the first month, from $4.99/month; new Cost-Optimized 2-core 4GB tier for $9.99/month."
+price: "$4.99/mo+"
+location: "Virginia, USA"
+buy_url: "https://rafftechnologies.com/pricing"
 copyright: false
 lang: en
 translation_key: raff/2026-10-27-black-friday-30off-vps

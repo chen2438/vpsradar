@@ -8,6 +8,10 @@ tags:
 - US VPS
 - Halloween
 description: "Caliber Node's seven-day Halloween sale runs October 26 to November 1, unlocking a new offer daily. Day one: Small Cloud Apps $8/year with code TREAT26."
+price: "$8/yr+"
+location: "Dallas, US / Multiple regions"
+expires: "2026-11-01"
+buy_url: "https://calibernode.com/halloween"
 copyright: false
 lang: en
 translation_key: calibernode/2026-10-25-halloween-sale-2026

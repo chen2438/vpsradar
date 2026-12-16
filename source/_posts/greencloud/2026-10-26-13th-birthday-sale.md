@@ -14,6 +14,9 @@ tags:
 - 加拿大VPS
 - 周年庆
 description: GreenCloud 13周年庆 10月26日至31日 UTC 三年付 1313 方案 每年22美元 2222 方案与 4TB 大盘鸡存储方案
+location: "全球多机房"
+expires: "2026-10-31"
+buy_url: "https://greencloudvps.com/billing/store/13th-birthday-sale"
 copyright: false
 ---
 ## GreenCloud 13周年庆

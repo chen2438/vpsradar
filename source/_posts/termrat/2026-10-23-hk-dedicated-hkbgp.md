@@ -8,6 +8,10 @@ tags:
 - 香港VPS
 - 独服
 description: TermRat 香港 Dell 企业级独立服务器 HKBGP 国际线路 280 美元月起 HKBGP-CN 大陆优化 1250 美元月起 先试用后付款
+price: "$280/月起"
+location: "中国香港"
+network: "HKBGP / HKBGP-CN · 最高 10 Gbps"
+buy_url: "https://cloud.termrat.com/index.php?rp=/store/dedicated-servers"
 copyright: false
 ---
 ## 香港独立服务器 HKBGP / HKBGP-CN

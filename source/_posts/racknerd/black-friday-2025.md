@@ -7,6 +7,9 @@ categories:
 tags:
 - 美国VPS
 description: 
+price: "$10.60/年起"
+location: "美国多机房"
+buy_url: "https://www.racknerd.com/"
 copyright: false
 ---
 

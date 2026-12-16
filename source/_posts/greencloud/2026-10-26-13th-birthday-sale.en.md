@@ -14,6 +14,9 @@ tags:
 - Canada VPS
 - Anniversary
 description: "GreenCloud 13th anniversary sale, October 26–31 UTC: three-year 1313 plans, $22/year 2222 plans and 4TB storage plans."
+location: "Multiple global locations"
+expires: "2026-10-31"
+buy_url: "https://greencloudvps.com/billing/store/13th-birthday-sale"
 copyright: false
 lang: en
 translation_key: greencloud/2026-10-26-13th-birthday-sale

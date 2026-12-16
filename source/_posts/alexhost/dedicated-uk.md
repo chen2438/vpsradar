@@ -8,6 +8,9 @@ tags:
 - 英国VPS
 - 独服
 description: 
+price: "€221/月"
+location: "英国"
+buy_url: "https://alexhost.com/"
 copyright: false
 ---
 

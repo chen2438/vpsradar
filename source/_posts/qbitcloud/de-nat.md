@@ -7,6 +7,10 @@ categories:
 tags:
 - 德国VPS
 description: 
+price: "¥1/月"
+location: "德国"
+network: "1 Gbps · NAT"
+buy_url: "https://www.qbitcloud.top/"
 copyright: false
 ---
 

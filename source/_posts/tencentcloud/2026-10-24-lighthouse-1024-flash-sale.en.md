@@ -8,6 +8,9 @@ tags:
 - Japan VPS
 - US VPS
 description: "Tencent Cloud Lighthouse 1024 Programmers' Day: 24 hourly flash sales for new and existing users; Silicon Valley / Tokyo / Bangkok, 2 cores, 2G RAM, 20M bandwidth for 99 CNY/year."
+price: "¥99/yr+"
+location: "Silicon Valley / Tokyo / Bangkok & more"
+buy_url: "https://cloud.tencent.com/"
 copyright: false
 lang: en
 translation_key: tencentcloud/2026-10-24-lighthouse-1024-flash-sale

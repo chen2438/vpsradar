@@ -8,6 +8,11 @@ tags:
 - 香港VPS
 - 公测
 description: 磐石云 香港新区 移动联通优化 NAT 500Mbps 无限流量 免费公测 每人限购一个 11月22日测试服停止
+price: "免费公测"
+location: "中国香港"
+network: "500 Mbps 不限流量 · NAT"
+expires: "2026-11-22"
+buy_url: "https://www.rockcloud.vip/index.php?rp=/store/xiang-gang-xin-qu-yi-dong-lian-tong-you-hua/nat"
 copyright: false
 ---
 ## 香港 NAT 500Mbps 无限流量 免费公测

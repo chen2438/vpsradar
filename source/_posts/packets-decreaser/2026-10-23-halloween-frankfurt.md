@@ -8,6 +8,9 @@ tags:
 - 德国VPS
 - 万圣节
 description: Packets Decreaser 万圣节促销 法兰克福 Equinix FR7 EPYC KVM 3 核 10GB 7.26 欧元月 IPv6 only 31 欧元年
+price: "€7.26/月起 · IPv6 €31/年"
+location: "德国法兰克福 (Equinix FR7)"
+buy_url: "https://cp.packets-decreaser.net/cart/halloween-deals/"
 copyright: false
 ---
 ## Packets Decreaser 万圣节 EPYC VPS(法兰克福 Equinix FR7)

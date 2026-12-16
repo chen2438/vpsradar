@@ -8,6 +8,9 @@ tags:
 - 美国VPS
 - 澳门VPS
 description: 
+price: "¥68.99/年起"
+location: "美国洛杉矶 / 澳门"
+buy_url: "https://akilecloud.com/"
 copyright: false
 ---
 

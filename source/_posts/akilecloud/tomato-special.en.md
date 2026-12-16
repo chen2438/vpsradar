@@ -8,6 +8,9 @@ tags:
 - US VPS
 - Macau VPS
 description: ""
+price: "¥68.99/yr+"
+location: "Los Angeles, US / Macau"
+buy_url: "https://akilecloud.com/"
 copyright: false
 lang: en
 translation_key: akilecloud/tomato-special

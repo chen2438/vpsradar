@@ -7,6 +7,10 @@ categories:
 tags:
 - 独服
 description: RackNerd 独立服务器特价 18 款配置 每月 105 美元起 100TB 流量 1Gbps 带宽 库存很少先到先得
+price: "$105/月起"
+location: "美国"
+network: "1 Gbps · 100 TB/月"
+buy_url: "https://www.racknerd.com/"
 copyright: false
 ---
 ## RackNerd 独立服务器特价(库存很少,先到先得)

@@ -8,6 +8,9 @@ tags:
 - US VPS
 - Dedicated Servers
 description: ""
+location: "Los Angeles / New York, USA"
+network: "10 Gbps Unmetered"
+buy_url: "https://www.racknerd.com/"
 copyright: false
 lang: en
 translation_key: racknerd/dedicated-sp

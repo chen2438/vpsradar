@@ -8,6 +8,9 @@ tags:
 - Dedicated Servers
 - Europe Dedicated Servers
 description: "Six HostNoc dedicated-server offers in Paris, Amsterdam, Düsseldorf, Dallas, London and Sydney from $15.95/month; code LET10 gives an extra 10% off the first month."
+price: "$15.95/mo+"
+coupon: "LET10"
+buy_url: "https://hostnoc.com/"
 copyright: false
 lang: en
 translation_key: hostnoc/2026-10-26-let10-dedicated

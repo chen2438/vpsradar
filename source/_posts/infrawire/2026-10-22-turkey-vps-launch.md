@@ -8,6 +8,11 @@ tags:
 - 土耳其VPS
 - 新品
 description: Infrawire 土耳其机房上线 VPS Entry 每月 8.30 欧元 2核 4GB NVMe 不限流量 Linux Windows 优惠码 LOWENDTALK 首月 15% 折扣
+price: "€8.30/月起"
+location: "土耳其"
+network: "10 Gbps 不限流量"
+coupon: "LOWENDTALK"
+buy_url: "https://infrawire.net/vps/turkey"
 copyright: false
 ---
 ## Infrawire 土耳其 VPS 上线

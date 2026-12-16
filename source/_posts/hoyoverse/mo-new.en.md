@@ -8,6 +8,9 @@ tags:
 - Macau VPS
 - Hong Kong VPS
 description: ""
+location: "Hong Kong (Macau IP)"
+coupon: "MO35OFF"
+buy_url: "https://mhyidc.com/"
 copyright: false
 lang: en
 translation_key: hoyoverse/mo-new

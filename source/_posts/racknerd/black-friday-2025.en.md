@@ -7,6 +7,9 @@ categories:
 tags:
 - US VPS
 description: ""
+price: "$10.60/yr+"
+location: "Multiple US locations"
+buy_url: "https://www.racknerd.com/"
 copyright: false
 lang: en
 translation_key: racknerd/black-friday-2025

@@ -7,6 +7,9 @@ categories:
 tags:
 - 新加坡VPS
 description: 
+location: "新加坡"
+network: "1 Gbps · 国际 BGP · NAT"
+buy_url: "https://www.rockcloud.vip/"
 copyright: false
 ---
 

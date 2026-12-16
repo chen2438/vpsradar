@@ -138,12 +138,20 @@ for prefix, language in [('', 'zh-CN'), ('en/', 'en')]:
     assert len(rows) == len([p for p in (ROOT / 'source/_posts').rglob('*.md') if p.name.endswith('.en.md') == bool(prefix)])
     assert all(row['url'].startswith('/en/') == bool(prefix) and file_for(row['url']).is_file() for row in rows)
     assert all(set(row) == {'title', 'description', 'url', 'price', 'location', 'expires', 'tags'} for row in rows)
+vendor_counts = {}
+for original in originals:
+    v = original.parent.name
+    vendor_counts[v] = vendor_counts.get(v, 0) + 1
 for original in originals:
     rel = original.relative_to(ROOT / 'source/_posts').with_suffix('').as_posix()
+    has_other = vendor_counts[original.parent.name] > 1
     for prefix in ['', 'en/']:
         html = (PUBLIC / prefix / rel / 'index.html').read_text()
-        assert 'class="vendor-related"' in html
-        assert 'More deals from this vendor' in html if prefix else '同商家其他优惠' in html
+        if has_other:
+            assert 'class="vendor-related"' in html, (prefix, rel)
+            assert ('More deals from this vendor' in html if prefix else '同商家其他优惠' in html), (prefix, rel)
+        else:
+            assert 'class="vendor-related"' not in html, (prefix, rel)
 js = (PUBLIC / 'js/deals-v5.js').read_text()
 assert "addEventListener('focus', search)" in js and 'fetch(input.dataset.index)' in js
 assert 'preload' not in js

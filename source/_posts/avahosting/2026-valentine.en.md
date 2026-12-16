@@ -8,6 +8,9 @@ tags:
 - Moldova VPS
 - Dedicated Servers
 description: ""
+location: "Moldova"
+coupon: "VAL10"
+buy_url: "https://ava.hosting/"
 copyright: false
 lang: en
 translation_key: avahosting/2026-valentine

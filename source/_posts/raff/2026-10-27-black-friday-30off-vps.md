@@ -8,6 +8,9 @@ tags:
 - 美国VPS
 - 黑五
 description: Raff Technologies 弗吉尼亚 AMD EPYC NVMe KVM VPS 通用型首月 7 折 4.99 美元月起 新增 Cost-Optimized 2核 4GB 9.99 美元月
+price: "$4.99/月起"
+location: "美国弗吉尼亚"
+buy_url: "https://rafftechnologies.com/pricing"
 copyright: false
 ---
 ## Raff Technologies 黑五首月 7 折 + 新低价档
