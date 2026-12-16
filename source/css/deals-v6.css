@@ -1,0 +1,39 @@
+.deal-summary,.vendor-header,.vendor-related{padding:1.25rem;margin:1rem 0;border:1px solid var(--light-grey,#aaa);border-radius:8px;background:var(--card-bg);color:var(--font-color)}
+.deal-summary dl{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin:.5rem 0}.deal-summary dt{font-weight:bold}.deal-summary dd{margin:0;overflow-wrap:anywhere}
+.deal-coupon-dd{display:inline-flex;align-items:center;gap:.45rem;flex-wrap:wrap}.deal-coupon-dd code{padding:.1rem .4rem;border-radius:4px;background:rgba(128,128,128,.14);font-weight:600}
+.deal-copy-btn{padding:.15rem .5rem;font-size:.78rem;line-height:1.4;border:1px solid #8886;border-radius:4px;background:transparent;color:var(--font-color);cursor:pointer;transition:all .15s}
+.deal-copy-btn:hover,.deal-copy-btn.copied{border-color:#49b1f5;color:#49b1f5}
+.deal-vendor-link{display:inline-block;padding:.4rem .8rem;border:1px solid currentColor;border-radius:6px}.deal-expired{display:inline-block;margin:0 .5rem;padding:0 .4rem;border:1px solid currentColor;border-radius:4px;color:var(--font-color)}
+.deal-expiry-notice{padding:1rem;border-left:4px solid #e89c32;background:var(--card-bg);color:var(--font-color)}[data-expires][hidden]{display:none!important}
+.deal-filter-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem;margin:0 0 1rem;padding:.55rem .9rem;border-radius:8px;background:var(--card-bg);box-shadow:var(--card-box-shadow);font-size:.88rem;color:var(--font-color)}
+.deal-filter-toggle{display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;user-select:none}.deal-filter-toggle input{cursor:pointer;accent-color:#49b1f5}
+.deal-filter-count{font-size:.82rem;opacity:.75}
+.nav-actions{display:flex;align-items:center;gap:14px;margin-left:14px;padding-left:14px;border-left:1px solid #8885;white-space:nowrap}
+#nav.hide-menu .nav-actions{margin-left:0;padding-left:0;border-left:0}
+.deal-search,.deal-search summary,#language-switcher{display:inline-flex;align-items:center;gap:4px}
+.deal-search{position:relative}.deal-search summary{list-style:none;color:var(--font-color);line-height:inherit}.deal-search summary::-webkit-details-marker{display:none}
+.deal-search-panel{position:fixed;right:1.5rem;top:64px;width:min(92vw,440px);max-height:72vh;overflow:auto;padding:1rem 1.1rem;border-radius:10px;border:1px solid #8883;background:var(--card-bg);color:var(--font-color);box-shadow:0 8px 24px #0003;z-index:100}
+.deal-search-panel label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.45rem}
+.deal-search-panel input[type=search]{display:block;width:100%;padding:.55rem .75rem;border:1px solid #8886;border-radius:6px;background:var(--card-bg);color:var(--font-color);font-size:.9rem;outline:none}
+.deal-search-panel input[type=search]:focus{border-color:#49b1f5}
+.deal-search-filters{display:flex;align-items:center;gap:.65rem;margin-top:.55rem;flex-wrap:wrap}
+.deal-search-filters select{flex:1;min-width:130px;padding:.35rem .5rem;border:1px solid #8885;border-radius:6px;background:var(--card-bg);color:var(--font-color);font-size:.82rem}
+.deal-search-panel .deal-search-active-label{display:inline-flex;align-items:center;gap:.35rem;margin:0;font-size:.82rem;font-weight:400;cursor:pointer;white-space:nowrap}
+.deal-search-active-label input{accent-color:#49b1f5;cursor:pointer}
+#deal-search-status{margin:.5rem 0 .25rem;font-size:.8rem;opacity:.75}
+#deal-search-results{list-style:none;margin:.25rem 0 0;padding:0}#deal-search-results li{padding:.45rem 0;border-bottom:1px solid #8882;white-space:normal;line-height:1.45;font-size:.88rem}#deal-search-results li:last-child{border-bottom:0}
+.deal-search-meta{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.25rem}
+.deal-search-badge{font-size:.74rem;padding:.05rem .4rem;border-radius:4px;background:rgba(128,128,128,.14);color:var(--font-color)}
+.deal-search-badge.price{background:rgba(73,177,245,.16);color:#1a7ec2;font-weight:600}
+.deal-search-badge.expired{background:rgba(232,156,50,.18);color:#c26d00}
+.deal-search-panel a{color:var(--font-color)!important}.vendors-index li{margin:.8rem 0}
+/* Full 1200:630 share cards; override Butterfly heights and hover zoom. */
+#recent-posts .recent-post-items .recent-post-item{height:auto;align-items:center}
+#recent-posts .recent-post-items .recent-post-item .post_cover{flex-shrink:0;height:auto;aspect-ratio:1200/630}
+#recent-posts .post_cover>a{display:block;width:100%;height:100%}
+#recent-posts .recent-post-items .recent-post-item .post_cover .post-bg,#recent-posts .recent-post-items .recent-post-item .post_cover .post-bg:hover{display:block;width:100%;height:100%;object-fit:cover;transform:none}
+#recent-posts .recent-post-items .recent-post-item>.recent-post-info{padding:20px 40px}
+@media(max-width:768px){#recent-posts .recent-post-items .recent-post-item .post_cover{width:100%}#recent-posts .recent-post-items .recent-post-item>.recent-post-info{padding:20px 20px 30px}}
+#aside-content .aside-list-item .thumbnail img{object-position:left center}
+.article-sort .article-sort-item-img{flex-shrink:0;height:auto;aspect-ratio:1200/630}
+.article-sort .article-sort-item-img img,.article-sort .article-sort-item-img img:hover{display:block;width:100%;height:100%;object-fit:cover;transform:none}

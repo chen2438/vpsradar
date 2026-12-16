@@ -4,6 +4,7 @@ mixin indexPostUI()
   #recent-posts.recent-posts.nc(class=masonryLayoutClass)
     if globalPageType === 'category'
       != vendor_header()
+    != deal_filter_bar()
     .recent-post-items
       each article, index in page.posts.data
         .recent-post-item

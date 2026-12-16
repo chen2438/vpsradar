@@ -3,8 +3,8 @@ const { escapeHTML } = require('hexo-util');
 const moment = require('moment-timezone');
 const esc = value => escapeHTML(String(value ?? ''));
 const labels = {
-  'zh-CN': { price: '价格', location: '机房', network: '线路', expires: '有效期', coupon: '优惠码', buy_url: '前往官网', expired: '已过期', notice: '此优惠已过期，请前往官网确认当前活动。', related: '同商家其他优惠', latest: '最新优惠', count: '篇优惠', vendors: '商家' },
-  en: { price: 'Price', location: 'Location', network: 'Network', expires: 'Valid until', coupon: 'Coupon', buy_url: 'Visit vendor', expired: 'Expired', notice: 'This deal has expired. Check the vendor website for current offers.', related: 'More deals from this vendor', latest: 'Latest deals', count: 'deals', vendors: 'Vendors' }
+  'zh-CN': { price: '价格', location: '机房', network: '线路', expires: '有效期', coupon: '优惠码', buy_url: '前往官网', expired: '已过期', notice: '此优惠已过期，请前往官网确认当前活动。', related: '同商家其他优惠', latest: '最新优惠', count: '篇优惠', vendors: '商家', copy: '复制', hide_expired: '隐藏已过期优惠' },
+  en: { price: 'Price', location: 'Location', network: 'Network', expires: 'Valid until', coupon: 'Coupon', buy_url: 'Visit vendor', expired: 'Expired', notice: 'This deal has expired. Check the vendor website for current offers.', related: 'More deals from this vendor', latest: 'Latest deals', count: 'deals', vendors: 'Vendors', copy: 'Copy', hide_expired: 'Hide expired deals' }
 };
 const t = ctx => labels[ctx.page.lang === 'en' ? 'en' : 'zh-CN'];
 // Dates are calendar dates in the site's configured timezone, valid through that day.
@@ -30,12 +30,19 @@ function safeLink(ctx, value, label) {
 const list = (ctx, posts) => '<ul>' + posts.map(p => `<li><a href="${esc(ctx.url_for(p.path))}">${esc(p.title)}</a>${marker(ctx, p)}</li>`).join('') + '</ul>';
 const latest = posts => posts.slice().sort((a, b) => b.date.valueOf() - a.date.valueOf() || a.path.localeCompare(b.path));
 hexo.extend.helper.register('expiry_badge', function (post) { return marker(this, post); });
+hexo.extend.helper.register('deal_filter_bar', function () {
+  return `<div class="deal-filter-bar"><label class="deal-filter-toggle"><input type="checkbox" class="hide-expired-toggle"><span>${esc(t(this).hide_expired)}</span></label><span class="deal-filter-count" aria-live="polite"></span></div>`;
+});
 hexo.extend.helper.register('deal_summary', function (post) {
   const fields = ['price', 'location', 'network', 'expires', 'coupon'];
   const populated = fields.filter(k => k === 'expires' ? expiry(post) : post[k] != null && String(post[k]).trim());
   const buy = post.buy_url ? safeLink(this, post.buy_url, t(this).buy_url) : '';
   if (!populated.length && !buy) return '';
-  return marker(this, post, true) + `<section class="deal-summary" aria-label="${this.page.lang === 'en' ? 'Deal summary' : '优惠概要'}">${marker(this, post)}<dl>` + populated.map(k => `<div><dt>${t(this)[k]}</dt><dd>${esc(k === 'expires' ? expiry(post) : post[k])}</dd></div>`).join('') + '</dl>' + buy + '</section>';
+  return marker(this, post, true) + `<section class="deal-summary" aria-label="${this.page.lang === 'en' ? 'Deal summary' : '优惠概要'}">${marker(this, post)}<dl>` + populated.map(k => {
+    const raw = k === 'expires' ? expiry(post) : String(post[k]).trim();
+    const val = k === 'coupon' ? `<code>${esc(raw)}</code><button type="button" class="deal-copy-btn" data-copy="${esc(raw)}">${esc(t(this).copy)}</button>` : esc(raw);
+    return `<div><dt>${t(this)[k]}</dt><dd${k === 'coupon' ? ' class="deal-coupon-dd"' : ''}>${val}</dd></div>`;
+  }).join('') + '</dl>' + buy + '</section>';
 });
 hexo.extend.helper.register('vendor_related', function (post) {
   const ids = post.categories.toArray().map(c => c._id);
@@ -57,8 +64,16 @@ hexo.extend.helper.register('vendors_index', function () {
 });
 hexo.extend.generator.register('vendors', () => ['zh-CN', 'en'].map(lang => ({ path: `${lang === 'en' ? 'en/' : ''}vendors/index.html`, layout: 'page', data: { lang, title: labels[lang].vendors, type: 'vendors', comments: false } })));
 hexo.extend.generator.register('deal-search', locals => ['zh-CN', 'en'].map(lang => ({
-  path: `${lang === 'en' ? 'en/' : ''}search-v4.json`,
-  data: JSON.stringify(latest(locals.posts.toArray().filter(p => (p.lang === 'en' ? 'en' : 'zh-CN') === lang && p.noindex !== true && p.indexing !== false)).map(p => ({ title: p.title, description: p.description || '', url: '/' + p.path.replace(/^\/+/, '') })))
+  path: `${lang === 'en' ? 'en/' : ''}search-v5.json`,
+  data: JSON.stringify(latest(locals.posts.toArray().filter(p => (p.lang === 'en' ? 'en' : 'zh-CN') === lang && p.noindex !== true && p.indexing !== false)).map(p => ({
+    title: p.title,
+    description: p.description || '',
+    url: '/' + p.path.replace(/^\/+/, ''),
+    price: p.price ? String(p.price).trim() : '',
+    location: p.location ? String(p.location).trim() : '',
+    expires: expiry(p),
+    tags: p.tags ? p.tags.toArray().map(tag => tag.name) : []
+  })))
 })));
 // Calendar rollover is checked in the browser as well, without a new deployment.
 hexo.extend.filter.register('after_render:html', html => html.includes('data-expires=') ? html.replace('</body>', `<script>(()=>{const today=new Intl.DateTimeFormat('en-CA',{timeZone:${JSON.stringify(hexo.config.timezone || 'UTC')},year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const get=t=>today.find(p=>p.type===t).value;const day=get('year')+'-'+get('month')+'-'+get('day');document.querySelectorAll('[data-expires]').forEach(el=>{el.hidden=el.dataset.expires>=day})})();</script></body>`) : html);

@@ -47,7 +47,8 @@ const root = path.resolve(__dirname, '..');
         assert(cover.includes("this.src='/img/default-cover-v2.webp'"), cover);
         assert(!/loliapi|\/img\/404\.jpg/.test(cover), cover);
       }
-      for (const value of ['deal-summary', 'TEST PRICE', 'TEST LOCATION', 'TEST NETWORK', '&lt;TEST&gt;', '2000-01-01', 'target="_blank" rel="sponsored nofollow noopener"', 'vendor-related']) assert(post.includes(value), value);
+      for (const value of ['deal-summary', 'TEST PRICE', 'TEST LOCATION', 'TEST NETWORK', '&lt;TEST&gt;', 'deal-copy-btn', '2000-01-01', 'target="_blank" rel="sponsored nofollow noopener"', 'vendor-related']) assert(post.includes(value), value);
+      assert(home.includes('hide-expired-toggle'));
       for (const label of prefix ? ['Price', 'Location', 'Network', 'Valid until', 'Coupon', 'Visit vendor', 'Expired'] : ['价格', '机房', '线路', '有效期', '优惠码', '前往官网', '已过期']) assert(post.includes(label), label);
       assert.match(post, /class="deal-expired" data-expires="2000-01-01">/);
       assert.match(post, /class="deal-expiry-notice" data-expires="2000-01-01">/);
@@ -64,7 +65,7 @@ const root = path.resolve(__dirname, '..');
       assert((await html(prefix + 'vendors')).includes('fixture-vendor'));
       for (const route of ['tags/thin', 'categories/thin-vendor', 'archives', 'page/2']) assert((await html(prefix + route)).includes('content="noindex,follow"'));
       assert(!(await html(prefix + 'tags/thick')).includes('content="noindex,follow"'));
-      const index = JSON.parse(await fs.readFile(path.join(dir, 'public', prefix, 'search-v4.json'), 'utf8'));
+      const index = JSON.parse(await fs.readFile(path.join(dir, 'public', prefix, 'search-v5.json'), 'utf8'));
       assert.equal(index.length, 7);
       assert(index.every(row => row.url.startsWith('/en/') === !!prefix));
       // Execute the exact inline expiry script with a controlled browser clock.

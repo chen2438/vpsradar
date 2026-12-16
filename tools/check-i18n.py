@@ -134,19 +134,19 @@ for prefix, language in [('', 'zh-CN'), ('en/', 'en')]:
     vendor_path = prefix + 'vendors/index.html'
     assert pages[vendor_path].lang == language
     assert ORIGIN + '/' + prefix + 'vendors/' in sitemap_urls
-    rows = json.loads((PUBLIC / prefix / 'search-v4.json').read_text())
+    rows = json.loads((PUBLIC / prefix / 'search-v5.json').read_text())
     assert len(rows) == len([p for p in (ROOT / 'source/_posts').rglob('*.md') if p.name.endswith('.en.md') == bool(prefix)])
     assert all(row['url'].startswith('/en/') == bool(prefix) and file_for(row['url']).is_file() for row in rows)
-    assert all(set(row) == {'title', 'description', 'url'} for row in rows)
+    assert all(set(row) == {'title', 'description', 'url', 'price', 'location', 'expires', 'tags'} for row in rows)
 for original in originals:
     rel = original.relative_to(ROOT / 'source/_posts').with_suffix('').as_posix()
     for prefix in ['', 'en/']:
         html = (PUBLIC / prefix / rel / 'index.html').read_text()
         assert 'class="vendor-related"' in html
         assert 'More deals from this vendor' in html if prefix else '同商家其他优惠' in html
-js = (PUBLIC / 'js/deals-v4.js').read_text()
+js = (PUBLIC / 'js/deals-v5.js').read_text()
 assert "addEventListener('focus', search)" in js and 'fetch(input.dataset.index)' in js
 assert 'preload' not in js
-assert (PUBLIC / 'js/deals-v4.js').stat().st_size < 2500
-assert (PUBLIC / 'css/deals-v5.css').stat().st_size < 3500
+assert (PUBLIC / 'js/deals-v5.js').stat().st_size < 6000
+assert (PUBLIC / 'css/deals-v6.css').stat().st_size < 5500
 print('Checked bilingual vendors, related deals, separate search indexes and lazy-loading asset budgets.')

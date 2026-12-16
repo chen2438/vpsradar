@@ -28,7 +28,15 @@ nav#nav
         span= ' ' + (page.lang === 'en' ? 'Search' : '搜索')
       .deal-search-panel
         label(for='deal-search-input')= page.lang === 'en' ? 'Search deals' : '搜索优惠'
-        input#deal-search-input(type='search' placeholder=page.lang === 'en' ? 'Vendor, region, coupon…' : '输入商家、地区或优惠码…' data-index=page.lang === 'en' ? '/en/search-v4.json' : '/search-v4.json' autocomplete='off')
+        input#deal-search-input(type='search' placeholder=page.lang === 'en' ? 'Vendor, region, coupon…' : '输入商家、地区或优惠码…' data-index=page.lang === 'en' ? '/en/search-v5.json' : '/search-v5.json' autocomplete='off')
+        .deal-search-filters
+          select#deal-search-region(aria-label=page.lang === 'en' ? 'Filter by region' : '按地区筛选')
+            option(value='')= page.lang === 'en' ? 'All regions' : '全部地区'
+            each r in (page.lang === 'en' ? [['US VPS','United States'],['Hong Kong VPS','Hong Kong'],['Japan VPS','Japan'],['Singapore VPS','Singapore'],['Germany VPS','Germany'],['UK VPS','United Kingdom'],['Netherlands VPS','Netherlands'],['Canada VPS','Canada'],['South Korea VPS','South Korea'],['Europe VPS','Europe']] : [['美国VPS','美国'],['香港VPS','香港'],['日本VPS','日本'],['新加坡VPS','新加坡'],['德国VPS','德国'],['英国VPS','英国'],['荷兰VPS','荷兰'],['加拿大VPS','加拿大'],['韩国VPS','韩国'],['欧洲VPS','欧洲']])
+              option(value=r[0])= r[1]
+          label.deal-search-active-label
+            input#deal-search-active(type='checkbox')
+            span= page.lang === 'en' ? 'Active only' : '仅看有效'
         p#deal-search-status(role='status')
         ul#deal-search-results
     - const languages = language_links()
