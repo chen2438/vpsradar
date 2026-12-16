@@ -152,9 +152,9 @@ for original in originals:
             assert ('More deals from this vendor' in html if prefix else '同商家其他优惠' in html), (prefix, rel)
         else:
             assert 'class="vendor-related"' not in html, (prefix, rel)
-js = (PUBLIC / 'js/deals-v5.js').read_text()
+js = (PUBLIC / 'js/deals-v6.js').read_text()
 assert "addEventListener('focus', search)" in js and 'fetch(input.dataset.index)' in js
 assert 'preload' not in js
-assert (PUBLIC / 'js/deals-v5.js').stat().st_size < 6000
-assert (PUBLIC / 'css/deals-v6.css').stat().st_size < 5500
+assert (PUBLIC / 'js/deals-v6.js').stat().st_size < 7500
+assert (PUBLIC / 'css/deals-v7.css').stat().st_size < 6500
 print('Checked bilingual vendors, related deals, separate search indexes and lazy-loading asset budgets.')

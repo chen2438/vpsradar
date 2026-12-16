@@ -21,6 +21,14 @@ if theme.aside.card_author.enable
         i(class=theme.aside.card_author.button.icon)
         span=theme.aside.card_author.button.text
 
+    .subscribe-actions
+      a.subscribe-btn.tg(href='https://t.me/vps_1nfo' target='_blank' rel='noopener' data-channel='telegram')
+        i.fab.fa-telegram-plane
+        span= page.lang === 'en' ? 'Telegram Channel' : 'Telegram 推送频道'
+      a.subscribe-btn.rss(href=url_for(page.lang === 'en' ? '/en/atom.xml' : '/atom.xml') data-channel='rss')
+        i.fas.fa-rss
+        span= page.lang === 'en' ? 'RSS Feed' : 'RSS 订阅'
+
     if(theme.social)
       .card-info-social-icons
         !=partial('includes/header/social', {}, {cache: true})

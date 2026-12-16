@@ -8,6 +8,11 @@
 .deal-filter-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem;margin:0 0 1rem;padding:.55rem .9rem;border-radius:8px;background:var(--card-bg);box-shadow:var(--card-box-shadow);font-size:.88rem;color:var(--font-color)}
 .deal-filter-toggle{display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;user-select:none}.deal-filter-toggle input{cursor:pointer;accent-color:#49b1f5}
 .deal-filter-count{font-size:.82rem;opacity:.75}
+.subscribe-actions{display:flex;flex-direction:column;gap:.5rem;margin:.85rem 0 .35rem}
+.subscribe-btn{display:flex;align-items:center;justify-content:center;gap:.45rem;padding:.48rem .75rem;border-radius:6px;font-size:.88rem;font-weight:600;text-decoration:none!important;transition:opacity .15s,transform .15s}
+.subscribe-btn:hover{opacity:.9;transform:translateY(-1px)}
+.subscribe-btn.tg{background:#229ed9;color:#fff!important}
+.subscribe-btn.rss{border:1px solid #8885;background:transparent;color:var(--font-color)!important}
 .nav-actions{display:flex;align-items:center;gap:14px;margin-left:14px;padding-left:14px;border-left:1px solid #8885;white-space:nowrap}
 #nav.hide-menu .nav-actions{margin-left:0;padding-left:0;border-left:0}
 .deal-search,.deal-search summary,#language-switcher{display:inline-flex;align-items:center;gap:4px}

@@ -1081,7 +1081,7 @@ inject:
     - <script defer src="/_vercel/insights/script.js"></script>
     # - <link rel="stylesheet" href="/xxx.css">
   bottom:
-    - <script defer src="/js/deals-v5.js"></script>
+    - <script defer src="/js/deals-v6.js"></script>
     # - <script src="xxxx"></script>
 
 # CDN Settings

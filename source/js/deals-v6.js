@@ -1,10 +1,21 @@
 (() => {
   const en = document.documentElement.lang === 'en';
+  const lang = en ? 'en' : 'zh-CN';
   const today = (() => {
     const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Singapore', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
     const g = k => p.find(x => x.type === k).value;
     return `${g('year')}-${g('month')}-${g('day')}`;
   })();
+
+  // Safe event helper for Vercel Web Analytics + extensible CustomEvent hook
+  const track = (name, data) => {
+    const payload = { ...data, lang, page: location.pathname };
+    try {
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      window.va('event', { name, data: payload });
+    } catch {}
+    try { window.dispatchEvent(new CustomEvent('vpsradar:track', { detail: { name, data: payload } })); } catch {}
+  };
 
   // 1. Enhanced lazy search (region + active-only filters + price/location/expiry badges)
   const details = document.querySelector('details.deal-search');
@@ -96,8 +107,20 @@
     apply(saved);
   }
 
-  // 3. One-click coupon copy button in deal summary
+  // 3. One-click coupon copy + outbound vendor / subscribe click tracking
   document.addEventListener('click', async e => {
+    const vendorLink = e.target.closest('a.deal-vendor-link');
+    if (vendorLink) {
+      let host = '';
+      try { host = new URL(vendorLink.href).hostname; } catch {}
+      track('vendor_click', { vendor: vendorLink.dataset.vendor || host, host });
+      return;
+    }
+    const subBtn = e.target.closest('a.subscribe-btn');
+    if (subBtn) {
+      track('subscribe_click', { channel: subBtn.dataset.channel || 'unknown' });
+      return;
+    }
     const btn = e.target.closest('.deal-copy-btn');
     if (!btn) return;
     const code = btn.dataset.copy || '';
@@ -117,6 +140,7 @@
       ta.remove();
     }
     if (ok) {
+      track('coupon_copy', { code });
       const orig = btn.dataset.orig || btn.textContent;
       btn.dataset.orig = orig;
       btn.textContent = en ? 'Copied' : '已复制';

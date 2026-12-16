@@ -19,12 +19,13 @@ function marker(ctx, post, notice = false) {
   if (!day) return '';
   return `<${notice ? 'aside' : 'span'} class="${notice ? 'deal-expiry-notice' : 'deal-expired'}" data-expires="${day}"${expired(day) ? '' : ' hidden'}>${esc(t(ctx)[notice ? 'notice' : 'expired'])}</${notice ? 'aside' : 'span'}>`;
 }
-function safeLink(ctx, value, label) {
+function safeLink(ctx, value, label, vendor = '') {
   try {
     const url = new URL(String(value), hexo.config.url);
     if (!['https:', 'http:'].includes(url.protocol)) return '';
     const external = url.origin !== new URL(hexo.config.url).origin;
-    return `<a class="deal-vendor-link" href="${esc(url.href)}"${external ? ' target="_blank" rel="sponsored nofollow noopener"' : ''}>${esc(label)}</a>`;
+    const vAttr = vendor ? ` data-vendor="${esc(vendor)}"` : '';
+    return `<a class="deal-vendor-link" href="${esc(url.href)}"${vAttr}${external ? ' target="_blank" rel="sponsored nofollow noopener"' : ''}>${esc(label)}</a>`;
   } catch { return ''; }
 }
 const list = (ctx, posts) => '<ul>' + posts.map(p => `<li><a href="${esc(ctx.url_for(p.path))}">${esc(p.title)}</a>${marker(ctx, p)}</li>`).join('') + '</ul>';
@@ -36,7 +37,8 @@ hexo.extend.helper.register('deal_filter_bar', function () {
 hexo.extend.helper.register('deal_summary', function (post) {
   const fields = ['price', 'location', 'network', 'expires', 'coupon'];
   const populated = fields.filter(k => k === 'expires' ? expiry(post) : post[k] != null && String(post[k]).trim());
-  const buy = post.buy_url ? safeLink(this, post.buy_url, t(this).buy_url) : '';
+  const vendor = post.categories?.toArray?.()?.[0]?.name || '';
+  const buy = post.buy_url ? safeLink(this, post.buy_url, t(this).buy_url, vendor) : '';
   if (!populated.length && !buy) return '';
   return marker(this, post, true) + `<section class="deal-summary" aria-label="${this.page.lang === 'en' ? 'Deal summary' : '优惠概要'}">${marker(this, post)}<dl>` + populated.map(k => {
     const raw = k === 'expires' ? expiry(post) : String(post[k]).trim();
@@ -55,7 +57,7 @@ hexo.extend.helper.register('vendor_header', function () {
   if (!term) return '';
   const data = this.site.data.vendors?.[term.name] || {};
   const intro = data[this.page.lang === 'en' ? 'intro_en' : 'intro_zh'];
-  return `<section class="vendor-header"><h2>${esc(term.name)}</h2>${intro ? `<p>${esc(intro)}</p>` : ''}${data.website ? safeLink(this, data.website, t(this).buy_url) : ''}<p>${term.length} ${t(this).count}</p><h3>${t(this).latest}</h3>${list(this, latest(term.posts.toArray()).slice(0, 5))}</section>`;
+  return `<section class="vendor-header"><h2>${esc(term.name)}</h2>${intro ? `<p>${esc(intro)}</p>` : ''}${data.website ? safeLink(this, data.website, t(this).buy_url, term.name) : ''}<p>${term.length} ${t(this).count}</p><h3>${t(this).latest}</h3>${list(this, latest(term.posts.toArray()).slice(0, 5))}</section>`;
 });
 hexo.extend.helper.register('vendors_index', function () {
   return '<ul class="vendors-index">' + this.site.categories.toArray().sort((a, b) => a.name.localeCompare(b.name)).map(c => {
