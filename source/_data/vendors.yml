@@ -540,3 +540,38 @@ vm6:
   website: "https://www.vm6.co.uk/"
   intro_zh: "VM6 Networks 是英国注册主机商，在诺里奇、考文垂与贝辛斯托克提供 AMD EPYC 与 Ryzen 9 9950X VirtFusion KVM VPS。"
   intro_en: "VM6 Networks is a UK provider offering AMD EPYC and Ryzen 9 9950X VirtFusion KVM VPS in Norwich, Coventry and Basingstoke."
+edgenat:
+  name: "EdgeNAT"
+  website: "https://www.edgenat.com/"
+  intro_zh: "EdgeNAT 成立于 2019 年（AS139803），提供中国香港、日本、韩国与美国洛杉矶等机房的优化线路及双 ISP 住宅 IP KVM VPS 与独立服务器。"
+  intro_en: "Founded in 2019 (AS139803), EdgeNAT offers optimized-route and dual-ISP KVM VPS and dedicated servers in Hong Kong, Japan, South Korea and Los Angeles."
+justhost:
+  name: "JustHost"
+  website: "https://justhost.asia/"
+  intro_zh: "JustHost 成立于 2006 年，在全球 40 多个机房提供不限流量 NVMe KVM VPS、VDS 与独立服务器，支持自由切换机房与支付宝付款。"
+  intro_en: "Founded in 2006, JustHost offers unmetered NVMe KVM VPS, VDS and dedicated servers across 40+ global locations with free location switching."
+hazi:
+  name: "HAZI.ro"
+  website: "https://hazi.ro/"
+  intro_zh: "HAZI.ro 是罗马尼亚主机商（AS57403），提供欧洲独享核心 VDS 与 KVM VPS，含免费每日自动备份与 DDoS 防护。"
+  intro_en: "HAZI.ro is a Romanian hosting provider (AS57403) offering European dedicated-core VDS and KVM VPS with free daily backups and DDoS protection."
+hostodo:
+  name: "Hostodo"
+  website: "https://hostodo.com/"
+  intro_zh: "Hostodo 成立于 2014 年（AS399804），在美国坦帕、拉斯维加斯与底特律提供 AMD EPYC NVMe KVM VPS 及支持 REST API / CLI / MCP 的多机资源池。"
+  intro_en: "Operating since 2014 (AS399804), Hostodo offers AMD EPYC NVMe KVM VPS and multi-VM Capacity pools with REST API, CLI and MCP in Tampa, Las Vegas and Detroit."
+colocrossing:
+  name: "ColoCrossing"
+  website: "https://www.colocrossing.com/"
+  intro_zh: "ColoCrossing 是美国老牌数据中心与服务器运营商，在洛杉矶、布法罗、纽约等机房提供大流量独立服务器与托管服务。"
+  intro_en: "ColoCrossing is a US datacenter and hosting provider offering high-bandwidth dedicated servers and colocation in Los Angeles, Buffalo, New York and more."
+vds-net:
+  name: "VDS.net"
+  website: "https://vds.net/"
+  intro_zh: "VDS.net 在荷兰阿姆斯特丹等欧洲机房提供 AMD EPYC 10Gbps NVMe KVM VPS 与独享核心 VDS。"
+  intro_en: "VDS.net offers AMD EPYC 10Gbps NVMe KVM VPS and dedicated-core VDS in Amsterdam, Netherlands and European locations."
+natvps:
+  name: "natvps.cc"
+  website: "https://natvps.cc/"
+  intro_zh: "natvps.cc 运营于立陶宛，提供美国、立陶宛、芬兰与英国等地的低价 NAT LXC/KVM VPS、5G 移动运营商 NAT KVM 与 AMD GPU 切片 VPS。"
+  intro_en: "Operated out of Lithuania, natvps.cc offers budget NAT LXC/KVM VPS, 5G mobile carrier NAT KVM and AMD GPU Slice VPS across the US, Lithuania, Finland and the UK."
