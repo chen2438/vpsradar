@@ -575,3 +575,28 @@ natvps:
   website: "https://natvps.cc/"
   intro_zh: "natvps.cc 运营于立陶宛，提供美国、立陶宛、芬兰与英国等地的低价 NAT LXC/KVM VPS、5G 移动运营商 NAT KVM 与 AMD GPU 切片 VPS。"
   intro_en: "Operated out of Lithuania, natvps.cc offers budget NAT LXC/KVM VPS, 5G mobile carrier NAT KVM and AMD GPU Slice VPS across the US, Lithuania, Finland and the UK."
+evorxa:
+  name: "Evorxa"
+  website: "https://evorxa.com/"
+  intro_zh: "Evorxa（由 Voxira 构建）在荷兰艾赫尔斯霍芬（Eygelshoven）提供 NVMe VPS、高主频游戏服务器、Windows/Linux 一键应用与 Shield DDoS 防护。"
+  intro_en: "Evorxa (built by Voxira) offers NVMe VPS, high-frequency game servers, Linux/Windows one-click apps and Shield DDoS protection in Eygelshoven, Netherlands."
+ganbeicloud:
+  name: "干杯云 (GanbeiCloud)"
+  website: "https://usvps24.com/"
+  intro_zh: "干杯云（usvps24）成立于 2026 年，主营美国加州 AT&T 与 Frontier（Verizon）真实家庭宽带、商业带宽及住宅 IP VPS，支持支付宝与微信支付。"
+  intro_en: "Founded in 2026, GanbeiCloud (usvps24) offers California AT&T and Frontier real residential and business broadband IP VPS with Alipay, WeChat Pay and USDT."
+epiture:
+  name: "Epiture"
+  website: "https://epiture.net/"
+  intro_zh: "Epiture 运营韩国首尔自有网络 AS401450（KINX Dogok / NetRealty Gasan），提供韩国本地直连路由 KVM VPS、支持 Downstream BGP 的 VPS 及托管与 IP Transit。"
+  intro_en: "Epiture operates its own Seoul network AS401450 (KINX Dogok / NetRealty Gasan), offering local-routed South Korea KVM VPS, downstream BGP VPS, colocation and IP transit."
+avsisp:
+  name: "AVSISP"
+  website: "https://www.avsisp.com/"
+  intro_zh: "AVSISP 运营自有网络 AS210464，提供阿尔巴尼亚欧洲机房 VPS 托管服务。"
+  intro_en: "AVSISP operates AS210464, providing European VPS hosting in Albania."
+vpslayer:
+  name: "VpsLayer"
+  website: "https://www.vpslayer.net/"
+  intro_zh: "VpsLayer（AS200912）提供荷兰阿姆斯特丹 NVMe KVM VPS、独立服务器拍卖平台及 Hetzner 拍卖独服与 Storage Box 转售服务。"
+  intro_en: "VpsLayer (AS200912) offers Amsterdam NVMe KVM VPS, dedicated server auctions, and resold Hetzner auction servers and Storage Boxes."
