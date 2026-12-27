@@ -118,5 +118,12 @@
   "d4-networks/2026-11-17-thanksgiving-kvm-69-yearly": [
     {"series": "KVM NVMe", "route": "", "months": 12, "currency": "USD", "plans": [{"cpu": 2, "ram": 5, "disk": 100, "traffic": 6000, "price": 69},
       {"cpu": 3, "ram": 7, "disk": 140, "traffic": 8000, "price": 89}]}
+  ],
+  "hostmayo/2026-12-22-kvm-lifetime-20off": [
+    {"series": "US / NL RAID-10 SSD", "route": "1 Gbps", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": null, "price": 4}, {"cpu": 2, "ram": 2, "disk": 40, "traffic": null, "price": 8}]},
+    {"series": "Kansas RAID-10 SSD", "route": "10 Gbps", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 2000, "price": 4}, {"cpu": 2, "ram": 2, "disk": 40, "traffic": 4000, "price": 8}]}
+  ],
+  "infrawire/2026-12-25-residential-lite-lowendtalk": [
+    {"series": "Lite NVMe · ISP IPv4", "route": "100 Mbps", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 2, "disk": 25, "traffic": null, "price": 9.07}]}
   ]
 }
