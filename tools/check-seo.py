@@ -320,3 +320,4 @@ print('Checked localized metadata, unique titles/descriptions, self-canonical pa
 
 # Render actual templates with synthetic front matter in a disposable site.
 subprocess.run(['node', str(ROOT / 'tools/check-deals.cjs')], cwd=ROOT, check=True)
+subprocess.run(['node', str(ROOT / 'tools/check-plans.cjs')], cwd=ROOT, check=True)

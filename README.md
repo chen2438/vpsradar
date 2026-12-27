@@ -323,3 +323,25 @@ descriptions and internal URLs; article bodies are excluded. The index loads on
 first focus, is reused for subsequent queries and returns at most 20 results.
 Versioned CSS and JavaScript respect the site's immutable asset cache policy.
 Active-only search requires a known expiry date on or after today in Singapore. Undated offers remain searchable with a validity warning.
+
+## Plan finder and expired deals
+
+The two homepages load their own plans-v1.json on demand. Add reviewed quotes to
+source/_data/plans.json under the Chinese post's relative path without .md.
+Use the article's billed price in its ISO currency, months per bill (1/3/6/12),
+vCPU, GB of RAM/disk and monthly transfer in GB (1000 GB per TB, null if unknown).
+Include the region, tier and storage type in series where relevant. Use " / "
+between routes. Keep series and route stable only for comparable offers.
+Append future observations under new dated posts, preserving older entries.
+History groups by vendor, series, route, CPU, RAM, disk, transfer, term and
+currency. It shows published promotional quotes, not live stock or renewal prices.
+Keep the original articles for conditions. Bump JS/CSS filenames in the template
+and tests for asset edits because Vercel serves immutable assets.
+
+After building, run `node tools/review-deals.cjs soon unknown` to list offers
+ending within seven days or lacking dates. Pass expired or later for other groups.
+For a confirmed early end, add the bilingual article key and the last valid
+Singapore calendar day to source/_data/ended.json, e.g.
+`{"vendor/article-slug":"2026-01-31"}`. Use only past dates. Rebuild and deploy.
+Remove that entry to restore the original deadline. No date is inferred from
+age. Run the SEO and language checks before publishing.

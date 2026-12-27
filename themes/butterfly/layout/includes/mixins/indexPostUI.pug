@@ -5,6 +5,16 @@ mixin indexPostUI()
     if globalPageType === 'category'
       != vendor_header()
     != deal_filter_bar()
+    if globalPageType === 'home' && page.current === 1 && site.data.plans
+      - const english = page.lang === 'en'
+      link(rel='stylesheet' href='/css/plans-v1.css')
+      details#plans(data-url=english ? '/en/plans-v1.json' : '/plans-v1.json')
+        summary
+          strong= english ? 'VPS plan finder' : 'VPS 套餐筛选'
+          span= english ? 'Prices · Specs · Routes · History' : '价格 · 配置 · 线路 · 历史低价'
+        .plans-body
+          p(role='status')= english ? 'Loading…' : '正在加载…'
+      script(defer src='/js/plans-v1.js')
     .recent-post-items
       each article, index in page.posts.data
         .recent-post-item

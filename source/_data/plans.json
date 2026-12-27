@@ -1,0 +1,122 @@
+{
+  "racknerd/2026-11-20-black-friday-kvm-15-98-yearly": [
+    {"series": "KVM SSD", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 3000, "price": 15.98},
+      {"cpu": 2, "ram": 2.5, "disk": 30, "traffic": 6000, "price": 27.98},
+      {"cpu": 4, "ram": 4, "disk": 60, "traffic": 10000, "price": 47.98},
+      {"cpu": 6, "ram": 6, "disk": 85, "traffic": 15000, "price": 74.98},
+      {"cpu": 6, "ram": 8, "disk": 140, "traffic": 20000, "price": 94.98}]}
+  ],
+  "racknerd/2026-12-07-december-kvm-21-99-yearly": [
+    {"series": "KVM SSD", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 3000, "price": 21.99},
+      {"cpu": 2, "ram": 2.5, "disk": 30, "traffic": 6000, "price": 35.99},
+      {"cpu": 4, "ram": 4, "disk": 60, "traffic": 10000, "price": 59.99},
+      {"cpu": 6, "ram": 6, "disk": 85, "traffic": 15000, "price": 89.99}]}
+  ],
+  "vps-tc/2026-12-27-istanbul-frankfurt-nyc-nvme-kvm-20tb": [
+    {"series": "TR / DE / US · NVMe", "route": "10–50 Gbps", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 20000, "price": 2.79},
+      {"cpu": 1, "ram": 2, "disk": 40, "traffic": 20000, "price": 4.19},
+      {"cpu": 2, "ram": 2, "disk": 50, "traffic": 20000, "price": 5.59},
+      {"cpu": 3, "ram": 3, "disk": 70, "traffic": 20000, "price": 8.39},
+      {"cpu": 4, "ram": 4, "disk": 80, "traffic": 20000, "price": 9.79}]},
+    {"series": "TR / DE / US · NVMe", "route": "10–50 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 20000, "price": 26.78},
+      {"cpu": 1, "ram": 2, "disk": 40, "traffic": 20000, "price": 40.22},
+      {"cpu": 2, "ram": 2, "disk": 50, "traffic": 20000, "price": 53.66},
+      {"cpu": 3, "ram": 3, "disk": 70, "traffic": 20000, "price": 80.54},
+      {"cpu": 4, "ram": 4, "disk": 80, "traffic": 20000, "price": 93.98}]}
+  ],
+  "enderhost/2026-12-10-ny-kvm-double-nvme-30-60-yearly": [
+    {"series": "NY NVMe", "route": "BGP", "months": 1, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 80, "traffic": 2000, "price": 3.84},
+      {"cpu": 2, "ram": 6, "disk": 120, "traffic": 3000, "price": 5.76},
+      {"cpu": 3, "ram": 8, "disk": 160, "traffic": 4000, "price": 7.68}]},
+    {"series": "NY NVMe", "route": "BGP", "months": 12, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 80, "traffic": 2000, "price": 30.6},
+      {"cpu": 2, "ram": 6, "disk": 120, "traffic": 3000, "price": 45.9},
+      {"cpu": 3, "ram": 8, "disk": 160, "traffic": 4000, "price": 61.2}]}
+  ],
+  "enderhost/2026-12-26-christmas-ny-kvm-4gb-29-38-yearly": [
+    {"series": "NY NVMe", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 40, "traffic": 2000, "price": 29.38},
+      {"cpu": 2, "ram": 6, "disk": 60, "traffic": 3000, "price": 44.06},
+      {"cpu": 3, "ram": 8, "disk": 80, "traffic": 4000, "price": 58.75},
+      {"cpu": 4, "ram": 12, "disk": 120, "traffic": 6000, "price": 88.13},
+      {"cpu": 4, "ram": 16, "disk": 160, "traffic": 8000, "price": 117.5},
+      {"cpu": 6, "ram": 24, "disk": 240, "traffic": 12000, "price": 176.26},
+      {"cpu": 8, "ram": 32, "disk": 320, "traffic": 16000, "price": 235.01}]}
+  ],
+  "panstar/2026-12-23-us-lax-premium-dc1-dc2-restock": [
+    {"series": "LAX Premium NVMe", "route": "CN2 GIA / 9929 / CMIN2", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 10, "traffic": 512, "price": 5.59},
+      {"cpu": 2, "ram": 2, "disk": 20, "traffic": 1024, "price": 10.39},
+      {"cpu": 2, "ram": 4, "disk": 40, "traffic": 2048, "price": 22.39},
+      {"cpu": 4, "ram": 8, "disk": 80, "traffic": 4096, "price": 47.99}]}
+  ],
+  "panstar/2026-12-19-tokyo-jp-inf-ryzen-9950x-launch": [
+    {"series": "JP INF NVMe", "route": "1 Gbps", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 2, "disk": 30, "traffic": 2000, "price": 9.09},
+      {"cpu": 2, "ram": 4, "disk": 60, "traffic": 4000, "price": 17.49},
+      {"cpu": 4, "ram": 8, "disk": 120, "traffic": 8000, "price": 33.59},
+      {"cpu": 6, "ram": 12, "disk": 180, "traffic": 12000, "price": 48.99},
+      {"cpu": 8, "ram": 16, "disk": 240, "traffic": 16000, "price": 62.99}]}
+  ],
+  "panstar/2026-12-08-tokyo-sony-sonet-residential-double-traffic": [
+    {"series": "JP Sony SSD", "route": "So-net", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 2000, "price": 69.99},
+      {"cpu": 2, "ram": 2, "disk": 40, "traffic": 4000, "price": 99.99},
+      {"cpu": 2, "ram": 4, "disk": 60, "traffic": 8000, "price": 159.99},
+      {"cpu": 4, "ram": 8, "disk": 80, "traffic": 16000, "price": 279.99}]}
+  ],
+  "ppflight/2026-12-24-los-angeles-us-lax02-tri-net-premium-launch": [
+    {"series": "US.LAX02 NVMe", "route": "CN2 GIA / CUGVIP / CMIN2", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 0.75, "disk": 10, "traffic": 500, "price": 6},
+      {"cpu": 1, "ram": 1, "disk": 10, "traffic": 800, "price": 8.29},
+      {"cpu": 1, "ram": 2, "disk": 20, "traffic": 1200, "price": 10.99},
+      {"cpu": 2, "ram": 2, "disk": 20, "traffic": 1800, "price": 16.5},
+      {"cpu": 4, "ram": 3, "disk": 60, "traffic": 3000, "price": 38.5}]}
+  ],
+  "vps-cat/2026-12-25-christmas-new-year-30off-hk-jp-us-de": [
+    {"series": "US SSD", "route": "NTT", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 1000, "price": 4.9}]},
+    {"series": "DE SSD", "route": "AS9929", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 1000, "price": 3.5}]},
+    {"series": "HK SSD", "route": "HGC", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 1000, "price": 7}]}
+  ],
+  "vmiss/2026-12-08-new-coupons-20off-10off": [
+    {"series": "HK SSD", "route": "BGP", "months": 1, "currency": "CAD", "plans": [{"cpu": 1, "ram": 1, "disk": 10, "traffic": 300, "price": 4.5}]},
+    {"series": "JP SSD", "route": "CN2", "months": 1, "currency": "CAD", "plans": [{"cpu": 1, "ram": 1, "disk": 10, "traffic": 400, "price": 10.8}]},
+    {"series": "LA SSD", "route": "TRI", "months": 1, "currency": "CAD", "plans": [{"cpu": 1, "ram": 1, "disk": 10, "traffic": 500, "price": 7.2}]}
+  ],
+  "hostsailor/2026-12-26-christmas-80off-nl-epyc-nvme-vps": [
+    {"series": "NL EPYC NVMe", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 30, "traffic": 1000, "price": 11.98},
+      {"cpu": 2, "ram": 2, "disk": 50, "traffic": 2000, "price": 21.58},
+      {"cpu": 4, "ram": 4, "disk": 80, "traffic": 4000, "price": 38.38},
+      {"cpu": 6, "ram": 6, "disk": 120, "traffic": 6000, "price": 55.18},
+      {"cpu": 8, "ram": 8, "disk": 150, "traffic": 8000, "price": 76.78}]}
+  ],
+  "naranjatech/2026-12-25-christmas-flash-sales-amsterdam-kvm": [
+    {"series": "NL NVMe", "route": "", "months": 12, "currency": "EUR", "plans": [{"cpu": 2, "ram": 2, "disk": 35, "traffic": 5000, "price": 19},
+      {"cpu": 2, "ram": 4, "disk": 50, "traffic": 10000, "price": 29},
+      {"cpu": 2, "ram": 4, "disk": 75, "traffic": 10000, "price": 29},
+      {"cpu": 3, "ram": 8, "disk": 100, "traffic": 10000, "price": 49}]}
+  ],
+  "evorxa/2026-12-24-christmas-netherlands-vps-25off-xmas25": [
+    {"series": "NL NVMe", "route": "", "months": 1, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 40, "traffic": null, "price": 3.74},
+      {"cpu": 3, "ram": 6, "disk": 50, "traffic": null, "price": 4.49},
+      {"cpu": 4, "ram": 8, "disk": 100, "traffic": null, "price": 8.99},
+      {"cpu": 4, "ram": 10, "disk": 150, "traffic": null, "price": 11.24},
+      {"cpu": 4, "ram": 16, "disk": 200, "traffic": null, "price": 29.99}]},
+    {"series": "NL NVMe", "route": "", "months": 3, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 40, "traffic": null, "price": 10.66},
+      {"cpu": 3, "ram": 6, "disk": 50, "traffic": null, "price": 12.8},
+      {"cpu": 4, "ram": 8, "disk": 100, "traffic": null, "price": 25.63},
+      {"cpu": 4, "ram": 10, "disk": 150, "traffic": null, "price": 32.04},
+      {"cpu": 4, "ram": 16, "disk": 200, "traffic": null, "price": 85.48}]}
+  ],
+  "epiture/2026-12-23-christmas-korea-kvm-20-yearly-bgp-vps": [
+    {"series": "KR KVM NVMe", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 16, "traffic": 128, "price": 20}]},
+    {"series": "KR KVM NVMe", "route": "BGP", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 16, "traffic": 128, "price": 4.4}]},
+    {"series": "KR KVM NVMe", "route": "BGP", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 16, "traffic": 128, "price": 47.52}]}
+  ],
+  "hostnamaste/2026-10-28-diwali-la-kvm-17-99-yearly": [
+    {"series": "LA NVMe", "route": "", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 2000, "price": 17.99},
+      {"cpu": 2, "ram": 2, "disk": 35, "traffic": 4000, "price": 29.99},
+      {"cpu": 2, "ram": 3, "disk": 55, "traffic": 6000, "price": 44.99},
+      {"cpu": 3, "ram": 4, "disk": 70, "traffic": 8000, "price": 59.99},
+      {"cpu": 4, "ram": 6, "disk": 100, "traffic": 12000, "price": 84.99},
+      {"cpu": 4, "ram": 8, "disk": 140, "traffic": 16000, "price": 109.99}]}
+  ],
+  "d4-networks/2026-11-17-thanksgiving-kvm-69-yearly": [
+    {"series": "KVM NVMe", "route": "", "months": 12, "currency": "USD", "plans": [{"cpu": 2, "ram": 5, "disk": 100, "traffic": 6000, "price": 69},
+      {"cpu": 3, "ram": 7, "disk": 140, "traffic": 8000, "price": 89}]}
+  ]
+}

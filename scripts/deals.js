@@ -9,6 +9,8 @@ const labels = {
 const t = ctx => labels[ctx.page.lang === 'en' ? 'en' : 'zh-CN'];
 // Dates are calendar dates in the site's configured timezone, valid through that day.
 function expiry(post) {
+  const cutoff = hexo.locals.get("data")?.ended?.[key(post)];
+  if (cutoff) return cutoff;
   const value = post.expires;
   const day = value instanceof Date ? value.toISOString().slice(0, 10) : String(value || '');
   return /^\d{4}-\d{2}-\d{2}$/.test(day) && moment(day, 'YYYY-MM-DD', true).isValid() ? day : '';
@@ -81,3 +83,18 @@ hexo.extend.generator.register('deal-search', locals => ['zh-CN', 'en'].map(lang
 })));
 // Calendar rollover is checked in the browser as well, without a new deployment.
 hexo.extend.filter.register('after_render:html', html => html.includes('data-expires=') ? html.replace('</body>', `<script>(()=>{const today=new Intl.DateTimeFormat('en-CA',{timeZone:${JSON.stringify(hexo.config.timezone || 'UTC')},year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const get=t=>today.find(p=>p.type===t).value;const day=get('year')+'-'+get('month')+'-'+get('day');document.querySelectorAll('[data-expires]').forEach(el=>{el.hidden=el.dataset.expires>=day})})();</script></body>`) : html);
+
+const { catalog, key } = require('./lib/catalog');
+hexo.extend.generator.register('plans', locals => {
+  const { plans, ended = {} } = hexo.locals.get('data') || {};
+  const posts = locals.posts.toArray();
+  for (const [id, day] of Object.entries(ended)) {
+    if (!posts.some(p => key(p) === id) || !moment(day, 'YYYY-MM-DD', true).isValid() || !expired(day))
+      throw Error('Expected a known article and past last valid day: ' + id);
+  }
+  if (!plans) return [];
+  return ['zh-CN','en'].map(lang => ({
+    path: (lang === 'en' ? 'en/' : '') + 'plans-v1.json',
+    data: JSON.stringify(catalog(posts.filter(p => (p.lang === 'en') === (lang === 'en')), plans, expiry))
+  }));
+});

@@ -21,6 +21,8 @@ const root = path.resolve(__dirname, '..');
         await fs.writeFile(path.join(dir, `source/_posts/fixture-${n}${suffix}.md`), content);
       }
     }
+    await fs.mkdir(path.join(dir,'source/_data'));
+    await fs.writeFile(path.join(dir,'source/_data/ended.json'), JSON.stringify({'fixture-5':'2001-01-01'}));
     // Exercise translated cards, legacy default/vendor covers and JPEG-only fallback.
     await fs.mkdir(path.join(dir, 'source/img/cards'), { recursive: true });
     for (const suffix of ['', '.en']) {
@@ -67,6 +69,8 @@ const root = path.resolve(__dirname, '..');
       assert(!(await html(prefix + 'tags/thick')).includes('content="noindex,follow"'));
       const index = JSON.parse(await fs.readFile(path.join(dir, 'public', prefix, 'search-v6.json'), 'utf8'));
       assert.equal(index.length, 7);
+      assert.equal(index.find(row=>row.title==='Fixture 5').expires, '2001-01-01');
+      assert((await html(prefix+'fixture-5')).includes('data-expires="2001-01-01"'));
       assert(index.every(row => row.url.startsWith('/en/') === !!prefix));
       // Exercise the actual browser search on both localized fixture pages.
       const { JSDOM } = require('jsdom');
