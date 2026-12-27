@@ -600,3 +600,33 @@ vpslayer:
   website: "https://www.vpslayer.net/"
   intro_zh: "VpsLayer（AS200912）提供荷兰阿姆斯特丹 NVMe KVM VPS、独立服务器拍卖平台及 Hetzner 拍卖独服与 Storage Box 转售服务。"
   intro_en: "VpsLayer (AS200912) offers Amsterdam NVMe KVM VPS, dedicated server auctions, and resold Hetzner auction servers and Storage Boxes."
+vps-tc:
+  name: "VPS.TC"
+  website: "https://vps.tc/"
+  intro_zh: "VPS.TC 注册于美国特拉华州，支持团队位于土耳其伊斯坦布尔（AS44382），在伊斯坦布尔、法兰克福与纽约提供大流量 NVMe KVM VPS。"
+  intro_en: "VPS.TC is a Delaware-registered brand with support in Istanbul (AS44382), offering high-bandwidth NVMe KVM VPS in Istanbul, Frankfurt and New York."
+skrime:
+  name: "SKRIME"
+  website: "https://skrime.eu/"
+  intro_zh: "SKRIME（AS215365）在荷兰艾赫尔斯霍芬 SkyLink 数据中心提供 AMD Ryzen 5950X/9950X 与 EPYC KVM VPS，支持支付宝、PayPal 与信用卡。"
+  intro_en: "SKRIME (AS215365) offers AMD Ryzen 5950X/9950X and EPYC KVM VPS in SkyLink Datacenter, Eygelshoven, Netherlands, accepting Alipay, PayPal and cards."
+naranjatech:
+  name: "NaranjaTech"
+  website: "https://naranjatech.com/"
+  intro_zh: "NaranjaTech 在荷兰阿姆斯特丹（AS41608）提供高性价比 RAID 10 NVMe AMD EPYC 与 Xeon KVM VPS。"
+  intro_en: "NaranjaTech offers reliable RAID 10 NVMe AMD EPYC and Xeon KVM VPS in Amsterdam, Netherlands (AS41608)."
+vmrack:
+  name: "VMRack"
+  website: "https://www.vmrack.net/"
+  intro_zh: "VMRack 是 EasyLink 旗下云基础设施服务商，在洛杉矶自建机房提供美国原生、三网优化及 CN2 GIA/9929/CMIN2 精品线路 VPS、裸金属与 CDN。"
+  intro_en: "VMRack (by EasyLink) operates its own Los Angeles facilities offering US native IP, China-optimized and CN2 GIA/9929/CMIN2 premium VPS, bare metal and CDN."
+vps-cat:
+  name: "VPS.CAT"
+  website: "https://vps.cat/"
+  intro_zh: "VPS.CAT 成立于 2026 年，主营香港直连、香港 HGC 双 ISP、日本双 ISP、美国 NTT 双 ISP 与德国 9929 优化线路 VPS，支持支付宝与 USDT。"
+  intro_en: "Founded in 2026, VPS.CAT offers Hong Kong direct, HK HGC dual-ISP, Japan dual-ISP, US NTT dual-ISP and Germany AS9929 VPS with Alipay and USDT."
+tothost:
+  name: "TotHost"
+  website: "https://tothost.vn/"
+  intro_zh: "TotHost 成立于 2013 年，是越南本土 IDC 商家，提供河内与胡志明市 VNPT/CMC 线路原生双 ISP IP、不限流量 VPS 与独立服务器。"
+  intro_en: "Founded in 2013, Vietnam-based TotHost offers unmetered native/dual-ISP IP VPS and dedicated servers on VNPT and CMC networks in Hanoi and Ho Chi Minh City."
