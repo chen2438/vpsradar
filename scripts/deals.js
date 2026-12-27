@@ -67,13 +67,14 @@ hexo.extend.helper.register('vendors_index', function () {
 });
 hexo.extend.generator.register('vendors', () => ['zh-CN', 'en'].map(lang => ({ path: `${lang === 'en' ? 'en/' : ''}vendors/index.html`, layout: 'page', data: { lang, title: labels[lang].vendors, type: 'vendors', comments: false } })));
 hexo.extend.generator.register('deal-search', locals => ['zh-CN', 'en'].map(lang => ({
-  path: `${lang === 'en' ? 'en/' : ''}search-v5.json`,
+  path: `${lang === 'en' ? 'en/' : ''}search-v6.json`,
   data: JSON.stringify(latest(locals.posts.toArray().filter(p => (p.lang === 'en' ? 'en' : 'zh-CN') === lang && p.noindex !== true && p.indexing !== false)).map(p => ({
     title: p.title,
     description: p.description || '',
     url: '/' + p.path.replace(/^\/+/, ''),
     price: p.price ? String(p.price).trim() : '',
     location: p.location ? String(p.location).trim() : '',
+    coupon: String(p.coupon ?? "").trim(),
     expires: expiry(p),
     tags: p.tags ? p.tags.toArray().map(tag => tag.name) : []
   })))

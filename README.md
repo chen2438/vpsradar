@@ -318,7 +318,8 @@ Each post links to up to five latest other deals in its vendor categories, withi
 its own language. No matching deals means the section has no links.
 
 Search uses native browser APIs and a custom Hexo generator, requiring no new
-package. `/search-v4.json` and `/en/search-v4.json` contain only titles,
+package. `/search-v6.json` and `/en/search-v6.json` contain coupon codes, prices, locations, expiry dates, tags, titles,
 descriptions and internal URLs; article bodies are excluded. The index loads on
 first focus, is reused for subsequent queries and returns at most 20 results.
 Versioned CSS and JavaScript respect the site's immutable asset cache policy.
+Active-only search requires a known expiry date on or after today in Singapore. Undated offers remain searchable with a validity warning.

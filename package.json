@@ -10,7 +10,7 @@
     "prepare:publish": "python3 tools/generate-cards.py && hexo clean && hexo generate && python3 tools/check-seo.py && python3 tools/check-i18n.py"
   },
   "hexo": {
-    "version": "8.1.1"
+    "version": "8.1.2"
   },
   "dependencies": {
     "hexo": "^8.0.0",

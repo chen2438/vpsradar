@@ -1,11 +1,11 @@
 (() => {
   const en = document.documentElement.lang === 'en';
   const lang = en ? 'en' : 'zh-CN';
-  const today = (() => {
+  const siteDate = () => {
     const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Singapore', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
     const g = k => p.find(x => x.type === k).value;
     return `${g('year')}-${g('month')}-${g('day')}`;
-  })();
+  };
 
   // Safe event helper for Vercel Web Analytics + extensible CustomEvent hook
   const track = (name, data) => {
@@ -33,15 +33,16 @@
           return r.json();
         });
         const rows = await index;
+        const today = siteDate();
         const query = input.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
         const region = regionSel ? regionSel.value : '';
         const activeOnly = activeChk ? activeChk.checked : false;
         const filtering = query.length > 0 || Boolean(region) || activeOnly;
         const hits = filtering ? rows.filter(row => {
-          if (activeOnly && row.expires && row.expires < today) return false;
+          if (activeOnly && (!row.expires || row.expires < today)) return false;
           if (region && !(row.tags || []).includes(region)) return false;
           if (!query.length) return true;
-          const hay = [row.title, row.description, row.location, row.price, ...(row.tags || [])].join(' ').toLocaleLowerCase();
+          const hay = [row.title, row.description, row.location, row.price, row.coupon, ...(row.tags || [])].join(' ').toLocaleLowerCase();
           return query.every(q => hay.includes(q));
         }).slice(0, 20) : [];
         results.replaceChildren(...hits.map(row => {
@@ -51,14 +52,20 @@
           link.textContent = row.title;
           li.append(link);
           const isExp = Boolean(row.expires && row.expires < today);
-          if (row.price || row.location || isExp) {
-            const meta = document.createElement('div');
-            meta.className = 'deal-search-meta';
-            if (row.price) { const s = document.createElement('span'); s.className = 'deal-search-badge price'; s.textContent = row.price; meta.append(s); }
-            if (row.location) { const s = document.createElement('span'); s.className = 'deal-search-badge'; s.textContent = row.location; meta.append(s); }
-            if (isExp) { const s = document.createElement('span'); s.className = 'deal-search-badge expired'; s.textContent = en ? 'Expired' : '已过期'; meta.append(s); }
-            li.append(meta);
-          }
+          const meta = document.createElement('div');
+          meta.className = 'deal-search-meta';
+          const badge = (text, style = '') => {
+            const span = document.createElement('span');
+            span.className = ('deal-search-badge ' + style).trim();
+            span.textContent = text;
+            meta.append(span);
+          };
+          if (row.price) badge(row.price, 'price');
+          if (row.location) badge(row.location);
+          if (!row.expires) badge(en ? 'Validity unknown' : '有效性待确认');
+          else if (isExp) badge(en ? 'Expired' : '已过期', 'expired');
+          else badge((en ? 'Valid through ' : '有效至 ') + row.expires);
+          li.append(meta);
           return li;
         }));
         status.textContent = filtering ? (en ? `${hits.length} results (up to 20)` : `${hits.length} 条结果（最多20条）`) : '';

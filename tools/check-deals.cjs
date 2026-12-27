@@ -65,9 +65,35 @@ const root = path.resolve(__dirname, '..');
       assert((await html(prefix + 'vendors')).includes('fixture-vendor'));
       for (const route of ['tags/thin', 'categories/thin-vendor', 'archives', 'page/2']) assert((await html(prefix + route)).includes('content="noindex,follow"'));
       assert(!(await html(prefix + 'tags/thick')).includes('content="noindex,follow"'));
-      const index = JSON.parse(await fs.readFile(path.join(dir, 'public', prefix, 'search-v5.json'), 'utf8'));
+      const index = JSON.parse(await fs.readFile(path.join(dir, 'public', prefix, 'search-v6.json'), 'utf8'));
       assert.equal(index.length, 7);
       assert(index.every(row => row.url.startsWith('/en/') === !!prefix));
+      // Exercise the actual browser search on both localized fixture pages.
+      const { JSDOM } = require('jsdom');
+      const { window } = new JSDOM(home, { runScripts: 'outside-only', url: 'https://example.org/' });
+      try {
+        const input = window.document.getElementById('deal-search-input');
+        assert.equal(input.dataset.index, '/' + prefix + 'search-v6.json');
+        window.fetch = async () => ({ ok: true, json: async () => index });
+        window.eval(await fs.readFile(path.join(root, 'source/js/deals-v7.js'), 'utf8'));
+        const results = window.document.getElementById('deal-search-results');
+        const query = async value => {
+          input.value = value;
+          input.dispatchEvent(new window.Event('input'));
+          await new Promise(resolve => setImmediate(resolve));
+          return results.textContent;
+        };
+        assert.match(await query('<test>'), /Fixture 1/);
+        assert(results.textContent.includes(prefix ? 'Expired' : '已过期'));
+        assert((await query('Fixture 3')).includes(prefix ? 'Validity unknown' : '有效性待确认'));
+        const active = window.document.getElementById('deal-search-active');
+        active.checked = true;
+        assert.match(await query(''), /Fixture 2/);
+        assert.equal(results.children.length, 1);
+        assert.equal(await query('<test>'), '');
+      } finally {
+        window.close();
+      }
       // Execute the exact inline expiry script with a controlled browser clock.
       const script = [...post.matchAll(/<script>(.*?)<\/script>/gs)].find(m => m[1].includes("querySelectorAll('[data-expires]')"))[1];
       for (const [now, shouldHide] of [['1999-12-31T04:00:00Z', true], ['2000-01-01T04:00:00Z', true], ['2000-01-02T04:00:00Z', false]]) {

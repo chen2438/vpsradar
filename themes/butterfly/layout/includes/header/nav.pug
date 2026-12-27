@@ -28,7 +28,7 @@ nav#nav
         span= ' ' + (page.lang === 'en' ? 'Search' : '搜索')
       .deal-search-panel
         label(for='deal-search-input')= page.lang === 'en' ? 'Search deals' : '搜索优惠'
-        input#deal-search-input(type='search' placeholder=page.lang === 'en' ? 'Vendor, region, coupon…' : '输入商家、地区或优惠码…' data-index=page.lang === 'en' ? '/en/search-v5.json' : '/search-v5.json' autocomplete='off')
+        input#deal-search-input(type='search' placeholder=page.lang === 'en' ? 'Vendor, region, coupon…' : '输入商家、地区或优惠码…' data-index=page.lang === 'en' ? '/en/search-v6.json' : '/search-v6.json' autocomplete='off')
         .deal-search-filters
           select#deal-search-region(aria-label=page.lang === 'en' ? 'Filter by region' : '按地区筛选')
             option(value='')= page.lang === 'en' ? 'All regions' : '全部地区'
