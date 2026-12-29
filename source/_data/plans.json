@@ -125,5 +125,42 @@
   ],
   "infrawire/2026-12-25-residential-lite-lowendtalk": [
     {"series": "Lite NVMe · ISP IPv4", "route": "100 Mbps", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 2, "disk": 25, "traffic": null, "price": 9.07}]}
+  ],
+  "centrixnodes/2026-12-28-buffalo-new-year-ipv6-7-year": [
+    {"series": "IPv6 only SSD", "route": "1 Gbps / BGP", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 0.5, "disk": 15, "traffic": 30000, "price": 0.75}, {"cpu": 1, "ram": 1, "disk": 30, "traffic": 30000, "price": 0.99}]},
+    {"series": "IPv6 only SSD", "route": "1 Gbps / BGP", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 0.5, "disk": 15, "traffic": 30000, "price": 7}, {"cpu": 1, "ram": 1, "disk": 30, "traffic": 30000, "price": 10}]},
+    {"series": "IPv4 + IPv6 SSD", "route": "1 Gbps / BGP", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 30, "traffic": 30000, "price": 1.5}, {"cpu": 2, "ram": 2, "disk": 60, "traffic": 30000, "price": 2.49}, {"cpu": 3, "ram": 4, "disk": 100, "traffic": 30000, "price": 3.99}, {"cpu": 4, "ram": 8, "disk": 160, "traffic": 30000, "price": 7.49}]},
+    {"series": "IPv4 + IPv6 SSD", "route": "1 Gbps / BGP", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 30, "traffic": 30000, "price": 15}, {"cpu": 2, "ram": 2, "disk": 60, "traffic": 30000, "price": 25}, {"cpu": 3, "ram": 4, "disk": 100, "traffic": 30000, "price": 40}, {"cpu": 4, "ram": 8, "disk": 160, "traffic": 30000, "price": 75}]}
+  ],
+  "hostishere/2026-12-28-frankfurt-ryzen-free-upgrade": [
+    {"series": "9950X NVMe", "route": "10 Gbps", "months": 1, "currency": "EUR", "plans": [{"cpu": 1, "ram": 1, "disk": 40, "traffic": 1000, "price": 3.49}, {"cpu": 2, "ram": 3, "disk": 70, "traffic": 2000, "price": 5.99}, {"cpu": 3, "ram": 5, "disk": 100, "traffic": 3000, "price": 8.99}]},
+    {"series": "9950X3D NVMe", "route": "10 Gbps", "months": 1, "currency": "EUR", "plans": [{"cpu": 1, "ram": 1, "disk": 40, "traffic": 1000, "price": 4.99}, {"cpu": 2, "ram": 3, "disk": 70, "traffic": 2000, "price": 7.99}]},
+    {"series": "7950X3D NVMe", "route": "10 Gbps", "months": 1, "currency": "EUR", "plans": [{"cpu": 2, "ram": 2, "disk": 25, "traffic": 1000, "price": 3.99}, {"cpu": 3, "ram": 4, "disk": 40, "traffic": 2000, "price": 6.99}]}
+  ],
+  "petrosky/2026-12-28-mini-linux-new-year-xmas": [
+    {"series": "Mini Linux NVMe", "route": "2 Gbps", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 2, "disk": 20, "traffic": null, "price": 5.24}]}
+  ],
+  "elypsecloud/2026-12-28-paris-kvm-lowend30": [
+    {"series": "Starter SSD", "route": "1 Gbps", "months": 1, "currency": "EUR", "plans": [{"cpu": 2, "ram": 4, "disk": 50, "traffic": null, "price": 4.19}]},
+    {"series": "Starter SSD", "route": "1 Gbps", "months": 12, "currency": "EUR", "plans": [{"cpu": 2, "ram": 4, "disk": 50, "traffic": null, "price": 39.19}]},
+    {"series": "Classic SSD", "route": "1 Gbps", "months": 1, "currency": "EUR", "plans": [{"cpu": 4, "ram": 8, "disk": 70, "traffic": null, "price": 6.99}]},
+    {"series": "Classic SSD", "route": "1 Gbps", "months": 12, "currency": "EUR", "plans": [{"cpu": 4, "ram": 8, "disk": 70, "traffic": null, "price": 62.99}]}
+  ],
+  "onefathom/2026-12-29-chicago-9950x-intro": [
+    {"series": "Chicago 9950X NVMe", "route": "1 Gbps", "months": 1, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 100, "traffic": 1000, "price": 7.75}]},
+    {"series": "Chicago 9950X NVMe", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 100, "traffic": 1000, "price": 79.05}]}
+  ],
+  "robovps/2026-12-29-earth-3-special": [
+    {"series": "Earth 3.0 SSD", "route": "250–300 Mbps", "months": 1, "currency": "RUB", "plans": [{"cpu": 4, "ram": 4, "disk": 70, "traffic": null, "price": 729}]}
+  ],
+  "khanwebhost/2026-12-29-ipv6-nvme-annual": [
+    {"series": "Singapore KVM IPv6 NVMe", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 7, "traffic": 1000, "price": 9.99}]},
+    {"series": "Japan LXC IPv6 NVMe", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 7, "traffic": 1000, "price": 9.99}]},
+    {"series": "Zurich KVM IPv6 NVMe", "route": "400 Mbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 7, "traffic": null, "price": 9.99}]},
+    {"series": "Germany KVM IPv6 NVMe", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 7, "traffic": null, "price": 9.99}]}
+  ],
+  "vm6/2026-12-29-norwich-xeon-budget-restock": [
+    {"series": "Norwich Xeon S NVMe", "route": "1 Gbps", "months": 1, "currency": "GBP", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 2000, "price": 1.75}]},
+    {"series": "Norwich Xeon M NVMe", "route": "1 Gbps", "months": 1, "currency": "GBP", "plans": [{"cpu": 1, "ram": 2, "disk": 40, "traffic": 4000, "price": 3.5}]}
   ]
 }
