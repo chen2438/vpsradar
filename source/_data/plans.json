@@ -162,5 +162,8 @@
   "vm6/2026-12-29-norwich-xeon-budget-restock": [
     {"series": "Norwich Xeon S NVMe", "route": "1 Gbps", "months": 1, "currency": "GBP", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": 2000, "price": 1.75}]},
     {"series": "Norwich Xeon M NVMe", "route": "1 Gbps", "months": 1, "currency": "GBP", "plans": [{"cpu": 1, "ram": 2, "disk": 40, "traffic": 4000, "price": 3.5}]}
+  ],
+  "666clouds/2026-12-30-los-angeles-ntt-199-restock": [
+    {"series": "LA NTT SSD", "route": "NTT", "months": 12, "currency": "CNY", "plans": [{"cpu": 1, "ram": 1, "disk": 15, "traffic": 800, "price": 199}]}
   ]
 }
