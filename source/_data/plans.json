@@ -165,5 +165,16 @@
   ],
   "666clouds/2026-12-30-los-angeles-ntt-199-restock": [
     {"series": "LA NTT SSD", "route": "NTT", "months": 12, "currency": "CNY", "plans": [{"cpu": 1, "ram": 1, "disk": 15, "traffic": 800, "price": 199}]}
+  ],
+  "tencentcloud/2026-12-30-lighthouse-sg-tokyo-new-user-annual": [
+    {"series": "SG / Tokyo Starter SSD \u00b7 new", "route": "20 Mbps", "months": 12, "currency": "USD", "plans": [{"cpu": 2, "ram": 2, "disk": 40, "traffic": 512, "price": 10.08}]},
+    {"series": "SG / Tokyo Starter SSD \u00b7 new", "route": "30 Mbps", "months": 12, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 60, "traffic": 1536, "price": 28.8}]},
+    {"series": "SG Starter SSD \u00b7 voucher", "route": "30 Mbps", "months": 12, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 60, "traffic": 1536, "price": 37}]}
+  ],
+  "breacloud/2026-12-30-los-angeles-ggboom40-return": [
+    {"series": "LA GGBOOM", "route": "500 Mbps", "months": 12, "currency": "HKD", "plans": [{"cpu": 1, "ram": 1, "disk": 20, "traffic": null, "price": 360}]}
+  ],
+  "isvoro/2026-12-30-hk-mo-lite-restock": [
+    {"series":"HK MO Lite","route":"500 Mbps","months":1,"currency":"CNY","plans":[{"cpu":1,"ram":1,"disk":5,"traffic":512,"price":9.9}]}
   ]
 }
