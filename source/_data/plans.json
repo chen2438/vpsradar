@@ -176,5 +176,11 @@
   ],
   "isvoro/2026-12-30-hk-mo-lite-restock": [
     {"series":"HK MO Lite","route":"500 Mbps","months":1,"currency":"CNY","plans":[{"cpu":1,"ram":1,"disk":5,"traffic":512,"price":9.9}]}
+  ],
+  "666clouds/2026-12-31-frankfurt-249-year": [
+    {"series": "Frankfurt SSD", "route": "300 Mbps", "months": 12, "currency": "CNY", "plans": [{"cpu": 1, "ram": 1, "disk": 15, "traffic": 820, "price": 249}]}
+  ],
+  "technovm/2026-12-31-singapore-bgp-standard-30off": [
+    {"series": "SG Standard SSD", "route": "BGP / 2 Gbps", "months": 1, "currency": "CNY", "plans": [{"cpu": 2, "ram": 4, "disk": 15, "traffic": 8000, "price": 44.8}]}
   ]
 }
