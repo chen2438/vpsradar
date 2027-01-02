@@ -182,5 +182,15 @@
   ],
   "technovm/2026-12-31-singapore-bgp-standard-30off": [
     {"series": "SG Standard SSD", "route": "BGP / 2 Gbps", "months": 1, "currency": "CNY", "plans": [{"cpu": 2, "ram": 4, "disk": 15, "traffic": 8000, "price": 44.8}]}
+  ],
+  "2ghz-net/2027-01-02-massachusetts-4gb-let199": [
+    {"series": "BOS999 Small SSD", "route": "100 Mbps", "months": 1, "currency": "USD", "plans": [{"cpu": 1, "ram": 4, "disk": 32, "traffic": 1000, "price": 1.99}]}
+  ],
+  "linveo/2027-01-02-intel-kvm-let27": [
+    {"series": "OH / TX Intel 4 GB NVMe", "route": "10 Gbps", "months": 1, "currency": "USD", "plans": [{"cpu": 2, "ram": 4, "disk": 25, "traffic": 2000, "price": 2.81}]},
+    {"series": "OH / TX Intel 16 GB NVMe", "route": "10 Gbps", "months": 1, "currency": "USD", "plans": [{"cpu": 6, "ram": 16, "disk": 100, "traffic": 4000, "price": 8.03}]}
+  ],
+  "servitro/2027-01-02-frankfurt-new-year-double-traffic": [
+    {"series": "Frankfurt EPYC entry NVMe", "route": "1 Gbps", "months": 12, "currency": "USD", "plans": [{"cpu": 1, "ram": 1, "disk": 10, "traffic": 1000, "price": 12}]}
   ]
 }
